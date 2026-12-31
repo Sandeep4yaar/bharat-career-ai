@@ -1,0 +1,10 @@
+{
+  "name": "Bharat Career AI",
+  "short_name": "BharatCareerAI",
+  "description": "India's AI-Powered Verified Job Discovery & Career Opportunity Platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060b18",
+  "theme_color": "#2563eb",
+  "lang": "en-IN"
+}
