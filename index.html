@@ -1,1 +1,2527 @@
-<meta name="google-site-verification" content="McrnLxTjqRTmRttzsDG5LZ9kyy04zGHpE-xdV3sgoUk" />
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BHARAT CAREER AI — Discover Opportunities. Build Your Future.</title>
+  <meta name="google-site-verification" content="McrnLxTjqRTmRttzsDG5LZ9kyy04zGHpE-xdV3sgoUk" />
+  <meta name="description" content="Bharat Career AI — India's AI-powered job discovery platform for verified Government jobs, PSUs, Private sector roles, Apprenticeships, Internships, Research, and International opportunities with live corrigendum tracking." />
+  <meta name="keywords" content="Bharat Career AI, Indian government jobs, sarkari naukri verified, UPSC, SSC, KPSC Karnataka jobs, PSU GATE jobs, ISRO internship, Indian private jobs, corrigendum tracker, Employment News India" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="author" content="Bharat Career AI" />
+  <meta name="theme-color" content="#060b18" />
+  <link rel="canonical" href="https://bharat-career-ai.vercel.app/" />
+  <link rel="manifest" href="/manifest.json" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Bharat Career AI" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:url" content="https://bharat-career-ai.vercel.app/" />
+  <meta property="og:title" content="BHARAT CAREER AI — Discover Opportunities. Build Your Future." />
+  <meta property="og:description" content="Official-source verified Government, PSU, Private, Apprenticeship, Internship, Research & International opportunities across India with live Corrigendum tracking." />
+  <meta property="og:image" content="https://bharat-career-ai.vercel.app/hero-bg.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BHARAT CAREER AI — India's Intelligent Job Discovery Platform" />
+  <meta name="twitter:description" content="Discover official-source verified jobs across all 36 Indian States & UTs with corrigendum tracking and zero-noise smart alerts." />
+  <meta name="twitter:image" content="https://bharat-career-ai.vercel.app/hero-bg.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Bharat Career AI",
+        "url": "https://bharat-career-ai.vercel.app/",
+        "description": "India's AI-powered career opportunity platform with official-source verification, corrigendum tracking, and strict sector-isolated smart alerts.",
+        "inLanguage": "en-IN",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://bharat-career-ai.vercel.app/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "Organization",
+        "name": "Bharat Career AI",
+        "url": "https://bharat-career-ai.vercel.app/",
+        "sameAs": ["https://github.com/Sandeep4yaar/bharat-career-ai"]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      --bg-main: #060b18;
+      --bg-elevated: rgba(13, 21, 42, 0.78);
+      --bg-card: rgba(15, 23, 46, 0.68);
+      --bg-card-hover: rgba(22, 34, 68, 0.88);
+      --bg-input: rgba(10, 17, 34, 0.85);
+      --border-subtle: rgba(148, 163, 184, 0.16);
+      --border-accent: rgba(6, 182, 212, 0.42);
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --accent-blue: #3b82f6;
+      --accent-cyan: #06b6d4;
+      --accent-violet: #8b5cf6;
+      --shadow-glass: 0 12px 36px rgba(2, 6, 23, 0.45);
+      --hero-overlay: linear-gradient(135deg, rgba(6, 11, 24, 0.92) 0%, rgba(11, 20, 44, 0.78) 55%, rgba(18, 14, 48, 0.86) 100%);
+    }
+
+    html[data-theme="light"] {
+      --bg-main: #f3f7fc;
+      --bg-elevated: rgba(255, 255, 255, 0.88);
+      --bg-card: rgba(255, 255, 255, 0.82);
+      --bg-card-hover: rgba(255, 255, 255, 0.98);
+      --bg-input: rgba(248, 250, 252, 0.96);
+      --border-subtle: rgba(15, 23, 42, 0.10);
+      --border-accent: rgba(37, 99, 235, 0.35);
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --accent-blue: #2563eb;
+      --accent-cyan: #0891b2;
+      --accent-violet: #7c3aed;
+      --shadow-glass: 0 10px 30px rgba(15, 23, 42, 0.08);
+      --hero-overlay: linear-gradient(135deg, rgba(15, 23, 42, 0.88) 0%, rgba(23, 37, 84, 0.80) 55%, rgba(46, 16, 101, 0.80) 100%);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-primary);
+      margin: 0;
+      overflow-x: hidden;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .bg-ambient {
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(37, 99, 235, 0.16), transparent 36%),
+        radial-gradient(circle at 86% 18%, rgba(139, 92, 246, 0.14), transparent 36%),
+        radial-gradient(circle at 50% 82%, rgba(6, 182, 212, 0.10), transparent 42%);
+    }
+
+    .glass {
+      background: var(--bg-card);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border-subtle);
+      box-shadow: var(--shadow-glass);
+    }
+
+    .glass-nav {
+      background: var(--bg-elevated);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .glass-hover {
+      transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .glass-hover:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-accent);
+      background: var(--bg-card-hover);
+    }
+
+    .gradient-text {
+      background: linear-gradient(90deg, #38bdf8 0%, #60a5fa 45%, #a78bfa 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #2563eb 0%, #06b6d4 55%, #7c3aed 100%);
+      color: #ffffff;
+      transition: opacity 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+    }
+    .btn-primary:hover {
+      opacity: 0.95;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.35);
+    }
+
+    .input-field {
+      background: var(--bg-input);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+    }
+    .input-field:focus {
+      outline: none;
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.18);
+    }
+
+    .text-sec { color: var(--text-secondary); }
+    .text-mut { color: var(--text-muted); }
+    .border-sub { border-color: var(--border-subtle); }
+
+    .hero-bg-wrap {
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.58;
+      pointer-events: none;
+    }
+    .hero-bg-overlay {
+      position: absolute;
+      inset: 0;
+      background: var(--hero-overlay);
+      pointer-events: none;
+    }
+
+    @keyframes pulseSoft {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+    .pulse-dot { animation: pulseSoft 2s infinite; }
+
+    /* Custom subtle scrollbars */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(100, 116, 139, 0.35); border-radius: 999px; }
+  </style>
+</head>
+<body class="bg-ambient min-h-screen antialiased">
+
+  <!-- 1. FUTURISTIC NAVIGATION BAR -->
+  <header class="glass-nav sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2.5 shrink-0">
+        <div class="w-9 h-9 rounded-xl btn-primary flex items-center justify-center shadow-lg">
+          <i data-lucide="radar" class="w-5 h-5 text-white"></i>
+        </div>
+        <div class="leading-tight">
+          <div class="font-extrabold tracking-tight text-sm sm:text-base">
+            BHARAT <span class="gradient-text">CAREER AI</span>
+          </div>
+          <div class="text-[10px] uppercase tracking-widest text-sec hidden sm:block">Verified Opportunity Intelligence</div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-0.5 text-xs xl:text-sm font-medium">
+        <a href="#search-hub" class="px-2.5 py-1.5 rounded-lg text-sec hover:text-cyan-400 transition whitespace-nowrap">Discover</a>
+        <a href="#sector-feeds" class="px-2.5 py-1.5 rounded-lg text-sec hover:text-cyan-400 transition whitespace-nowrap">Sectors</a>
+        <a href="#discovery-grids" class="px-2.5 py-1.5 rounded-lg text-sec hover:text-cyan-400 transition whitespace-nowrap">Explore</a>
+        <a href="#corrigendum-hub" class="px-2.5 py-1.5 rounded-lg text-sec hover:text-cyan-400 transition whitespace-nowrap">Corrigenda</a>
+        <a href="#employment-news" class="px-2.5 py-1.5 rounded-lg text-sec hover:text-cyan-400 transition whitespace-nowrap">Emp. News</a>
+        <a href="#smart-alerts" class="px-2.5 py-1.5 rounded-lg text-sec hover:text-cyan-400 transition whitespace-nowrap">Smart Alerts</a>
+        <a href="#resources" class="px-2.5 py-1.5 rounded-lg text-sec hover:text-cyan-400 transition whitespace-nowrap">Resources</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <span class="hidden 2xl:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 whitespace-nowrap">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 pulse-dot"></span>
+          Free Access
+        </span>
+
+        <button id="btn-saved-drawer" type="button" class="glass px-2.5 py-1.5 rounded-lg text-xs font-medium flex items-center gap-1.5 hover:border-cyan-400/50 transition whitespace-nowrap" title="Saved Opportunities">
+          <i data-lucide="bookmark" class="w-4 h-4 text-cyan-400"></i>
+          <span class="hidden sm:inline">Saved</span>
+          <span id="saved-count-badge" class="px-1.5 py-0.5 rounded-md text-[11px] font-bold bg-cyan-500/20 text-cyan-400">0</span>
+        </button>
+
+        <button id="btn-theme-toggle" type="button" class="glass p-2 rounded-lg hover:border-cyan-400/50 transition shrink-0" aria-label="Toggle dark or light theme" title="Switch Dark / Light Theme">
+          <i id="icon-sun" data-lucide="sun" class="w-4 h-4 text-amber-400 hidden"></i>
+          <i id="icon-moon" data-lucide="moon" class="w-4 h-4 text-cyan-300"></i>
+        </button>
+
+        <button id="btn-profile-modal" type="button" class="btn-primary px-3 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1.5 whitespace-nowrap">
+          <i data-lucide="user-check" class="w-4 h-4"></i>
+          <span id="nav-profile-label">Sign In</span>
+        </button>
+
+        <button id="btn-mobile-menu" type="button" class="lg:hidden glass p-2 rounded-lg" aria-label="Open menu">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-sub px-4 py-3 space-y-1.5">
+      <a href="#search-hub" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm text-sec hover:bg-blue-500/10">AI Job Search &amp; Explorer</a>
+      <a href="#sector-feeds" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm text-sec hover:bg-blue-500/10">Govt &amp; Private Vacancies</a>
+      <a href="#discovery-grids" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm text-sec hover:bg-blue-500/10">State, Qualification &amp; Industry</a>
+      <a href="#corrigendum-hub" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm text-sec hover:bg-blue-500/10">Corrigendum Tracker &amp; Featured</a>
+      <a href="#personalized-hub" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm text-sec hover:bg-blue-500/10">Personalized Recommendations</a>
+      <a href="#employment-news" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm text-sec hover:bg-blue-500/10">Employment News Updates</a>
+      <a href="#smart-alerts" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm text-sec hover:bg-blue-500/10">Smart Alert Preferences</a>
+      <a href="#resources" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm text-sec hover:bg-blue-500/10">Career Resources</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 2. ANIMATED HERO SECTION & 3. POWERFUL AI JOB SEARCH BOX -->
+    <section class="hero-bg-wrap border-b border-sub">
+      <img src="./hero-bg.png" alt="Futuristic Bharat Career AI Intelligence Network" class="hero-bg-img max-w-full h-auto" />
+      <div class="hero-bg-overlay"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-12 sm:pt-14 sm:pb-16">
+        <div class="max-w-4xl mx-auto text-center text-white">
+          <div class="inline-flex flex-wrap items-center justify-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-cyan-400/30 text-xs font-medium text-cyan-200 mb-5">
+            <span class="w-2 h-2 rounded-full bg-cyan-400 pulse-dot"></span>
+            <span>Phase 1 Live Platform</span>
+            <span class="opacity-40">•</span>
+            <span>100% Official-Source Verified</span>
+            <span class="opacity-40">•</span>
+            <span>No Login Required</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+            Discover Opportunities.<br />
+            <span class="gradient-text">Build Your Future.</span>
+          </h1>
+          <p class="mt-4 text-sm sm:text-lg text-slate-200/90 max-w-2xl mx-auto">
+            India's AI-powered career intelligence platform uniting Government, PSU, Private, Apprenticeship, Internship, Research, and International opportunities — with live corrigendum tracking and direct official portal verification.
+          </p>
+
+          <!-- 3. POWERFUL AI JOB SEARCH BOX -->
+          <div id="search-hub" class="mt-8 rounded-2xl p-3 sm:p-4 bg-slate-950/75 backdrop-blur-xl border border-cyan-400/30 shadow-2xl text-left">
+            <div class="flex flex-col md:flex-row gap-2.5">
+              <div class="relative flex-1">
+                <i data-lucide="sparkles" class="w-5 h-5 text-cyan-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                <input
+                  id="ai-search-input"
+                  type="text"
+                  placeholder="Ask AI: e.g. 'Karnataka govt engineering jobs', 'ISRO internship', 'corrigendum', 'closing soon'..."
+                  class="w-full pl-11 pr-10 py-3.5 rounded-xl bg-slate-900/90 border border-slate-700/80 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-cyan-400"
+                />
+                <button id="btn-clear-search" type="button" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white" aria-label="Clear search">
+                  <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+              </div>
+              <button id="btn-ai-search" type="button" class="btn-primary px-6 py-3.5 rounded-xl font-semibold text-sm flex items-center justify-center gap-2 shrink-0">
+                <i data-lucide="search" class="w-4 h-4"></i>
+                <span>AI Search</span>
+              </button>
+            </div>
+
+            <!-- Quick AI Prompt Suggestions -->
+            <div class="mt-3 flex flex-wrap items-center gap-2 text-xs">
+              <span class="text-slate-400 font-medium">Try AI intents:</span>
+              <button type="button" class="quick-query px-2.5 py-1 rounded-full bg-white/10 hover:bg-cyan-500/25 text-cyan-200 border border-white/10 transition" data-query="Karnataka govt">Karnataka Govt</button>
+              <button type="button" class="quick-query px-2.5 py-1 rounded-full bg-white/10 hover:bg-cyan-500/25 text-cyan-200 border border-white/10 transition" data-query="PSU GATE engineering">PSU GATE Engineering</button>
+              <button type="button" class="quick-query px-2.5 py-1 rounded-full bg-white/10 hover:bg-cyan-500/25 text-cyan-200 border border-white/10 transition" data-query="ISRO research internship">ISRO / Research</button>
+              <button type="button" class="quick-query px-2.5 py-1 rounded-full bg-white/10 hover:bg-cyan-500/25 text-cyan-200 border border-white/10 transition" data-query="corrigendum">Corrigendum Updates</button>
+              <button type="button" class="quick-query px-2.5 py-1 rounded-full bg-white/10 hover:bg-cyan-500/25 text-cyan-200 border border-white/10 transition" data-query="international">International</button>
+            </div>
+
+            <!-- Structured Filter Bar -->
+            <div class="mt-3 pt-3 border-t border-slate-800 grid grid-cols-2 sm:grid-cols-4 gap-2">
+              <select id="filter-sector" class="px-3 py-2 rounded-lg bg-slate-900/90 border border-slate-700 text-slate-200 text-xs focus:outline-none focus:border-cyan-400">
+                <option value="ALL">All Sectors (7)</option>
+                <option value="Government">Government (Central &amp; State)</option>
+                <option value="PSU">Public Sector Undertakings</option>
+                <option value="Private">Private Sector</option>
+                <option value="Apprenticeship">Apprenticeships</option>
+                <option value="Internship">Internships</option>
+                <option value="Research">Research Positions</option>
+                <option value="International">International (Indian Applicants)</option>
+              </select>
+
+              <select id="filter-state" class="px-3 py-2 rounded-lg bg-slate-900/90 border border-slate-700 text-slate-200 text-xs focus:outline-none focus:border-cyan-400">
+                <option value="ALL">All States &amp; UTs</option>
+                <option value="All India">All India</option>
+                <option value="Karnataka">Karnataka</option>
+                <option value="Maharashtra">Maharashtra</option>
+                <option value="Delhi NCR">Delhi NCR</option>
+                <option value="Tamil Nadu">Tamil Nadu</option>
+                <option value="Telangana">Telangana</option>
+                <option value="Uttar Pradesh">Uttar Pradesh</option>
+                <option value="Gujarat">Gujarat</option>
+                <option value="International">International</option>
+              </select>
+
+              <select id="filter-qualification" class="px-3 py-2 rounded-lg bg-slate-900/90 border border-slate-700 text-slate-200 text-xs focus:outline-none focus:border-cyan-400">
+                <option value="ALL">All Qualifications</option>
+                <option value="10th / 12th Pass">10th / 12th Pass</option>
+                <option value="Diploma / ITI">Diploma / ITI</option>
+                <option value="Any Graduate">Any Graduate</option>
+                <option value="B.Tech / B.E.">B.Tech / B.E.</option>
+                <option value="Postgraduate / M.Tech">Postgraduate / M.Tech</option>
+                <option value="PhD / Research">PhD / Research</option>
+              </select>
+
+              <select id="filter-sort" class="px-3 py-2 rounded-lg bg-slate-900/90 border border-slate-700 text-slate-200 text-xs focus:outline-none focus:border-cyan-400">
+                <option value="relevance">Sort: AI Relevance</option>
+                <option value="closing">Sort: Closing Soonest</option>
+                <option value="newest">Sort: Recently Published</option>
+                <option value="vacancies">Sort: Most Vacancies</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Animated Statistics & Counters -->
+          <div class="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 text-left">
+            <div class="rounded-2xl p-4 bg-slate-950/60 backdrop-blur-md border border-white/10">
+              <div class="flex items-center justify-between text-cyan-400 mb-1">
+                <span class="text-xs font-medium text-slate-300">Active Verified Openings</span>
+                <i data-lucide="shield-check" class="w-4 h-4"></i>
+              </div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-white"><span class="counter" data-target="48620">0</span>+</div>
+              <div class="text-[11px] text-emerald-400 mt-0.5">100% direct official links</div>
+            </div>
+
+            <div class="rounded-2xl p-4 bg-slate-950/60 backdrop-blur-md border border-white/10">
+              <div class="flex items-center justify-between text-blue-400 mb-1">
+                <span class="text-xs font-medium text-slate-300">Official Portals Monitored</span>
+                <i data-lucide="globe" class="w-4 h-4"></i>
+              </div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-white"><span class="counter" data-target="340">0</span>+</div>
+              <div class="text-[11px] text-slate-300 mt-0.5">UPSC, SSC, PSCs, PSUs &amp; Labs</div>
+            </div>
+
+            <div class="rounded-2xl p-4 bg-slate-950/60 backdrop-blur-md border border-white/10">
+              <div class="flex items-center justify-between text-violet-400 mb-1">
+                <span class="text-xs font-medium text-slate-300">Corrigenda Tracked</span>
+                <i data-lucide="git-compare" class="w-4 h-4"></i>
+              </div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-white"><span class="counter" data-target="1290">0</span>+</div>
+              <div class="text-[11px] text-violet-300 mt-0.5">Versioned deadline &amp; rule diffs</div>
+            </div>
+
+            <div class="rounded-2xl p-4 bg-slate-950/60 backdrop-blur-md border border-white/10">
+              <div class="flex items-center justify-between text-emerald-400 mb-1">
+                <span class="text-xs font-medium text-slate-300">States &amp; UTs Covered</span>
+                <i data-lucide="map-pin" class="w-4 h-4"></i>
+              </div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-white"><span class="counter" data-target="36">0</span></div>
+              <div class="text-[11px] text-cyan-300 mt-0.5">+ Global Indian-eligible roles</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-14">
+
+      <!-- LIVE VERIFIED OPPORTUNITIES EXPLORER (Responds to AI Search + All Discovery Filters) -->
+      <section id="results-section" class="space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <div class="flex items-center gap-2">
+              <h2 class="text-xl sm:text-2xl font-bold tracking-tight">Verified Opportunity Explorer</h2>
+              <span id="results-count-pill" class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-500/15 text-blue-400 border border-blue-500/30">18 matches</span>
+            </div>
+            <p class="text-xs sm:text-sm text-sec mt-0.5">Phase 1 curated demonstration database — every listing links directly to its verified official portal.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <label class="glass px-3 py-1.5 rounded-lg text-xs font-medium flex items-center gap-2 cursor-pointer">
+              <input id="toggle-corrigendum-only" type="checkbox" class="accent-violet-500 rounded" />
+              <span>Corrigendum Issued Only</span>
+            </label>
+            <button id="btn-reset-all-filters" type="button" class="glass px-3 py-1.5 rounded-lg text-xs font-medium text-sec hover:text-cyan-400 transition">
+              Reset Filters
+            </button>
+          </div>
+        </div>
+
+        <!-- Active AI Intent Chips -->
+        <div id="ai-intent-bar" class="hidden glass rounded-xl px-4 py-2.5 flex flex-wrap items-center gap-2 text-xs">
+          <span class="font-semibold text-cyan-400 flex items-center gap-1">
+            <i data-lucide="cpu" class="w-3.5 h-3.5"></i> AI Parsed Intent:
+          </span>
+          <div id="ai-intent-chips" class="flex flex-wrap gap-1.5"></div>
+        </div>
+
+        <!-- Cards Grid -->
+        <div id="jobs-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+
+        <!-- Empty State -->
+        <div id="jobs-empty" class="hidden glass rounded-2xl p-10 text-center">
+          <i data-lucide="search-x" class="w-10 h-10 text-sec mx-auto mb-3"></i>
+          <h3 class="font-bold text-base">No matching verified opportunities found</h3>
+          <p class="text-sm text-sec mt-1">Try broadening your state, sector, or qualification filter, or reset all filters.</p>
+          <button id="btn-empty-reset" type="button" class="mt-4 btn-primary px-4 py-2 rounded-lg text-xs font-semibold">Show All Opportunities</button>
+        </div>
+      </section>
+
+      <!-- 4. TRENDING RECRUITMENT OPPORTUNITIES -->
+      <section id="trending-section" class="space-y-4">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-cyan-400">High Demand</span>
+            <h2 class="text-xl sm:text-2xl font-bold tracking-tight">Trending Recruitment Opportunities</h2>
+          </div>
+          <span class="text-xs text-sec hidden sm:inline">Ranked by applicant verification volume</span>
+        </div>
+        <div id="trending-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+      </section>
+
+      <!-- 5. LATEST GOVERNMENT VACANCIES & 6. LATEST PRIVATE-SECTOR VACANCIES -->
+      <section id="sector-feeds" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- 5. Latest Government Vacancies -->
+        <div class="glass rounded-2xl p-5 flex flex-col">
+          <div class="flex items-center justify-between gap-2 pb-3 border-b border-sub">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-xl bg-blue-500/15 border border-blue-500/30 flex items-center justify-center text-blue-400">
+                <i data-lucide="landmark" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h2 class="font-bold text-base sm:text-lg">Latest Government Vacancies</h2>
+                <p class="text-xs text-sec">Central, State PSCs, Railways, Banking &amp; Defence</p>
+              </div>
+            </div>
+            <button type="button" class="jump-filter text-xs font-semibold text-cyan-400 hover:underline" data-filter-type="sector" data-filter-val="Government">View All</button>
+          </div>
+          <div id="govt-feed-list" class="divide-y divide-slate-500/15 mt-2 flex-1"></div>
+        </div>
+
+        <!-- 6. Latest Private-Sector Vacancies -->
+        <div class="glass rounded-2xl p-5 flex flex-col">
+          <div class="flex items-center justify-between gap-2 pb-3 border-b border-sub">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-xl bg-violet-500/15 border border-violet-500/30 flex items-center justify-center text-violet-400">
+                <i data-lucide="building-2" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h2 class="font-bold text-base sm:text-lg">Latest Private-Sector Vacancies</h2>
+                <p class="text-xs text-sec">Verified direct-company career portals only</p>
+              </div>
+            </div>
+            <button type="button" class="jump-filter text-xs font-semibold text-cyan-400 hover:underline" data-filter-type="sector" data-filter-val="Private">View All</button>
+          </div>
+          <div id="private-feed-list" class="divide-y divide-slate-500/15 mt-2 flex-1"></div>
+        </div>
+      </section>
+
+      <!-- 7. STATE-WISE, 8. QUALIFICATION-WISE & 9. INDUSTRY-WISE DISCOVERY + ANALYTICS -->
+      <section id="discovery-grids" class="space-y-8">
+        <!-- 7. State-wise Job Discovery -->
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-cyan-400">Regional Intelligence</span>
+              <h2 class="text-xl sm:text-2xl font-bold tracking-tight">State-Wise Job Discovery</h2>
+            </div>
+            <span class="text-xs text-sec">Click any region to filter live</span>
+          </div>
+          <div id="state-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3"></div>
+        </div>
+
+        <!-- 8. Qualification-wise & 9. Industry-wise + Live Chart -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-7 space-y-6">
+            <!-- 8. Qualification-wise -->
+            <div class="glass rounded-2xl p-5 space-y-3">
+              <div class="flex items-center justify-between">
+                <h3 class="font-bold text-base sm:text-lg flex items-center gap-2">
+                  <i data-lucide="graduation-cap" class="w-5 h-5 text-cyan-400"></i>
+                  Qualification-Wise Discovery
+                </h3>
+                <span class="text-xs text-sec">Filter by degree</span>
+              </div>
+              <div id="qualification-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
+            </div>
+
+            <!-- 9. Industry-wise -->
+            <div class="glass rounded-2xl p-5 space-y-3">
+              <div class="flex items-center justify-between">
+                <h3 class="font-bold text-base sm:text-lg flex items-center gap-2">
+                  <i data-lucide="briefcase" class="w-5 h-5 text-violet-400"></i>
+                  Industry-Wise Discovery
+                </h3>
+                <span class="text-xs text-sec">8 core domains</span>
+              </div>
+              <div id="industry-grid" class="flex flex-wrap gap-2"></div>
+            </div>
+          </div>
+
+          <!-- Interactive Intelligence Dashboard Chart -->
+          <div class="lg:col-span-5 glass rounded-2xl p-5 flex flex-col justify-between">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <div>
+                <h3 class="font-bold text-base">Live Opportunity Analytics</h3>
+                <p class="text-xs text-sec">Real-time distribution across verified listings</p>
+              </div>
+              <div class="flex rounded-lg overflow-hidden border border-sub text-xs">
+                <button id="chart-mode-sector" type="button" class="px-2.5 py-1 bg-blue-600 text-white font-semibold">Sector</button>
+                <button id="chart-mode-state" type="button" class="px-2.5 py-1 text-sec hover:text-cyan-400">State</button>
+              </div>
+            </div>
+            <div class="relative h-64 w-full">
+              <canvas id="analytics-chart"></canvas>
+            </div>
+            <p class="text-[11px] text-mut mt-3">Click any segment or bar to inspect opportunities in that category above.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. JOBS CLOSING SOON & 11. RECENTLY PUBLISHED VACANCIES -->
+      <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- 10. Jobs Closing Soon -->
+        <div class="glass rounded-2xl p-5">
+          <div class="flex items-center justify-between pb-3 border-b border-sub">
+            <div class="flex items-center gap-2">
+              <i data-lucide="alarm-clock" class="w-5 h-5 text-rose-400"></i>
+              <h2 class="font-bold text-base sm:text-lg">Jobs Closing Soon</h2>
+            </div>
+            <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-rose-500/15 text-rose-400 border border-rose-500/30">Urgent Deadlines</span>
+          </div>
+          <div id="closing-soon-list" class="divide-y divide-slate-500/15 mt-2"></div>
+        </div>
+
+        <!-- 11. Recently Published Vacancies -->
+        <div class="glass rounded-2xl p-5">
+          <div class="flex items-center justify-between pb-3 border-b border-sub">
+            <div class="flex items-center gap-2">
+              <i data-lucide="sparkles" class="w-5 h-5 text-emerald-400"></i>
+              <h2 class="font-bold text-base sm:text-lg">Recently Published Vacancies</h2>
+            </div>
+            <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">Freshly Verified</span>
+          </div>
+          <div id="recently-published-list" class="divide-y divide-slate-500/15 mt-2"></div>
+        </div>
+      </section>
+
+      <!-- 12. FEATURED RECRUITMENT NOTIFICATIONS & PRIORITY CORRIGENDUM TRACKER -->
+      <section id="corrigendum-hub" class="space-y-6">
+        <!-- Corrigendum Watch Highlight -->
+        <div class="glass rounded-2xl p-5 sm:p-6 border border-violet-500/35">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-sub">
+            <div>
+              <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-violet-400">
+                <i data-lucide="git-compare" class="w-4 h-4"></i> Priority Feature • Corrigendum Tracking
+              </span>
+              <h2 class="text-xl sm:text-2xl font-bold tracking-tight mt-0.5">Active Recruitment Corrigenda &amp; Amendments</h2>
+              <p class="text-xs sm:text-sm text-sec mt-0.5">Track deadline extensions, vacancy revisions, and eligibility amendments with side-by-side version diffs.</p>
+            </div>
+            <button id="btn-filter-corrigenda" type="button" class="btn-primary px-4 py-2 rounded-xl text-xs font-semibold shrink-0">
+              Filter All Corrigenda
+            </button>
+          </div>
+          <div id="corrigendum-list" class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4"></div>
+        </div>
+
+        <!-- 12. Featured Recruitment Notifications (PSU, Apprenticeship, Internship, Research, International) -->
+        <div class="space-y-3">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-cyan-400">Beyond Standard Jobs</span>
+            <h2 class="text-xl sm:text-2xl font-bold tracking-tight">Featured Notifications: PSUs, Internships, Research &amp; Global</h2>
+          </div>
+          <div id="featured-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+        </div>
+      </section>
+
+      <!-- 13. PERSONALIZED JOB RECOMMENDATIONS (Zero-Login Instant Personalization) -->
+      <section id="personalized-hub" class="glass rounded-2xl p-5 sm:p-6 space-y-5">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div>
+            <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-cyan-400">
+              <i data-lucide="wand-2" class="w-4 h-4"></i> AI Match Engine • Optional Registration
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold tracking-tight mt-0.5">Personalized Job Recommendations</h2>
+            <p class="text-xs sm:text-sm text-sec mt-0.5">Select your preferences below for instant match scoring — no account required.</p>
+          </div>
+
+          <div class="flex flex-wrap gap-2">
+            <select id="pref-state" class="input-field px-3 py-2 rounded-xl text-xs font-medium">
+              <option value="Karnataka">My State: Karnataka</option>
+              <option value="All India">My State: All India</option>
+              <option value="Maharashtra">My State: Maharashtra</option>
+              <option value="Delhi NCR">My State: Delhi NCR</option>
+              <option value="Tamil Nadu">My State: Tamil Nadu</option>
+              <option value="Telangana">My State: Telangana</option>
+              <option value="Uttar Pradesh">My State: Uttar Pradesh</option>
+              <option value="Gujarat">My State: Gujarat</option>
+            </select>
+
+            <select id="pref-qual" class="input-field px-3 py-2 rounded-xl text-xs font-medium">
+              <option value="B.Tech / B.E.">Qualification: B.Tech / B.E.</option>
+              <option value="Any Graduate">Qualification: Any Graduate</option>
+              <option value="Postgraduate / M.Tech">Qualification: Postgraduate / M.Tech</option>
+              <option value="Diploma / ITI">Qualification: Diploma / ITI</option>
+              <option value="PhD / Research">Qualification: PhD / Research</option>
+              <option value="10th / 12th Pass">Qualification: 10th / 12th Pass</option>
+            </select>
+
+            <select id="pref-sector" class="input-field px-3 py-2 rounded-xl text-xs font-medium">
+              <option value="Government">Focus: Government</option>
+              <option value="PSU">Focus: PSU</option>
+              <option value="Private">Focus: Private Sector</option>
+              <option value="Research">Focus: Research &amp; Internships</option>
+              <option value="International">Focus: International</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="recommended-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+      </section>
+
+      <!-- 14. EMPLOYMENT NEWS UPDATES -->
+      <section id="employment-news" class="space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-amber-400">Authorized-Style Factual Summaries</span>
+            <h2 class="text-xl sm:text-2xl font-bold tracking-tight">Employment News Weekly Digest</h2>
+          </div>
+          <a href="https://employmentnews.gov.in" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-cyan-400 hover:underline inline-flex items-center gap-1">
+            <span>Visit Official employmentnews.gov.in</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+
+        <div class="glass rounded-2xl p-4 sm:p-5 space-y-4">
+          <div class="flex items-start gap-2.5 p-3 rounded-xl bg-amber-500/10 border border-amber-500/25 text-xs text-sec">
+            <i data-lucide="file-check-2" class="w-4 h-4 text-amber-400 shrink-0 mt-0.5"></i>
+            <span><strong>Editorial Integrity Policy:</strong> Bharat Career AI publishes only concise factual vacancy summaries with official reference numbers and links to original recruitment notices — never reproducing full copyrighted publications.</span>
+          </div>
+          <div id="emp-news-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+        </div>
+      </section>
+
+      <!-- 15. SUBSCRIPTION & SMART ALERT PREFERENCES -->
+      <section id="smart-alerts" class="glass rounded-2xl p-5 sm:p-7 border border-cyan-500/30">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-7 space-y-4">
+            <div>
+              <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-cyan-400">
+                <i data-lucide="bell-ring" class="w-4 h-4"></i> Zero-Noise Smart Alerts
+              </span>
+              <h2 class="text-xl sm:text-2xl font-bold tracking-tight mt-0.5">Precision Subscription &amp; Alert Preferences</h2>
+              <p class="text-xs sm:text-sm text-sec mt-1">
+                Control exactly what reaches you. Choose <strong>Karnataka + Government</strong> and you will never receive irrelevant private-sector spam.
+              </p>
+            </div>
+
+            <form id="smart-alert-form" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-semibold mb-1.5">Target State / Region</label>
+                  <select id="alert-state" class="input-field w-full px-3 py-2.5 rounded-xl text-sm">
+                    <option value="Karnataka">Karnataka (incl. All India)</option>
+                    <option value="All India">All India Only</option>
+                    <option value="Maharashtra">Maharashtra (incl. All India)</option>
+                    <option value="Delhi NCR">Delhi NCR (incl. All India)</option>
+                    <option value="Tamil Nadu">Tamil Nadu (incl. All India)</option>
+                    <option value="Telangana">Telangana (incl. All India)</option>
+                    <option value="Uttar Pradesh">Uttar Pradesh (incl. All India)</option>
+                    <option value="Gujarat">Gujarat (incl. All India)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold mb-1.5">Qualification Filter</label>
+                  <select id="alert-qual" class="input-field w-full px-3 py-2.5 rounded-xl text-sm">
+                    <option value="ALL">Any Qualification</option>
+                    <option value="B.Tech / B.E.">B.Tech / B.E.</option>
+                    <option value="Any Graduate">Any Graduate</option>
+                    <option value="Postgraduate / M.Tech">Postgraduate / M.Tech</option>
+                    <option value="Diploma / ITI">Diploma / ITI</option>
+                    <option value="PhD / Research">PhD / Research</option>
+                    <option value="10th / 12th Pass">10th / 12th Pass</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold mb-1.5">Allowed Sectors (strict exclusion for unchecked sectors)</label>
+                <div id="alert-sectors-wrap" class="flex flex-wrap gap-2">
+                  <label class="glass px-3 py-1.5 rounded-lg text-xs flex items-center gap-1.5 cursor-pointer">
+                    <input type="checkbox" name="alert-sector" value="Government" checked class="accent-cyan-500" /> Government
+                  </label>
+                  <label class="glass px-3 py-1.5 rounded-lg text-xs flex items-center gap-1.5 cursor-pointer">
+                    <input type="checkbox" name="alert-sector" value="PSU" checked class="accent-cyan-500" /> PSU
+                  </label>
+                  <label class="glass px-3 py-1.5 rounded-lg text-xs flex items-center gap-1.5 cursor-pointer">
+                    <input type="checkbox" name="alert-sector" value="Private" class="accent-cyan-500" /> Private Sector
+                  </label>
+                  <label class="glass px-3 py-1.5 rounded-lg text-xs flex items-center gap-1.5 cursor-pointer">
+                    <input type="checkbox" name="alert-sector" value="Apprenticeship" class="accent-cyan-500" /> Apprenticeship
+                  </label>
+                  <label class="glass px-3 py-1.5 rounded-lg text-xs flex items-center gap-1.5 cursor-pointer">
+                    <input type="checkbox" name="alert-sector" value="Internship" class="accent-cyan-500" /> Internship
+                  </label>
+                  <label class="glass px-3 py-1.5 rounded-lg text-xs flex items-center gap-1.5 cursor-pointer">
+                    <input type="checkbox" name="alert-sector" value="Research" class="accent-cyan-500" /> Research
+                  </label>
+                  <label class="glass px-3 py-1.5 rounded-lg text-xs flex items-center gap-1.5 cursor-pointer">
+                    <input type="checkbox" name="alert-sector" value="International" class="accent-cyan-500" /> International
+                  </label>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-semibold mb-1.5">Delivery Email (Optional for Demo)</label>
+                  <input id="alert-email" type="email" placeholder="you@example.com" class="input-field w-full px-3 py-2.5 rounded-xl text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold mb-1.5">Alert Cadence</label>
+                  <select id="alert-cadence" class="input-field w-full px-3 py-2.5 rounded-xl text-sm">
+                    <option value="Instant + Corrigenda">Instant + Corrigendum Alerts</option>
+                    <option value="Daily Digest">Daily Evening Digest</option>
+                    <option value="Weekly Employment News">Weekly Digest Only</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+                <label class="flex items-center gap-2 text-xs text-sec cursor-pointer">
+                  <input id="alert-corrigendum-priority" type="checkbox" checked class="accent-violet-500" />
+                  <span>Priority push on Corrigendum / Deadline changes</span>
+                </label>
+                <button type="submit" class="btn-primary px-5 py-2.5 rounded-xl text-sm font-semibold flex items-center gap-2">
+                  <i data-lucide="bell-plus" class="w-4 h-4"></i>
+                  <span>Save Smart Alert Rule</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Live Smart Alert Simulator -->
+          <div class="lg:col-span-5 glass rounded-2xl p-4 sm:p-5 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 pb-3 border-b border-sub">
+                <h3 class="font-bold text-sm flex items-center gap-1.5">
+                  <i data-lucide="shield-alert" class="w-4 h-4 text-cyan-400"></i>
+                  Live Alert Filter Preview
+                </h3>
+                <span id="alert-preview-count" class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-cyan-500/20 text-cyan-400">0 matches</span>
+              </div>
+              <div id="alert-exclusion-banner" class="mt-3 p-2.5 rounded-xl bg-emerald-500/10 border border-emerald-500/25 text-xs text-emerald-400"></div>
+              <div id="alert-preview-list" class="mt-3 space-y-2 max-h-52 overflow-y-auto pr-1"></div>
+            </div>
+
+            <div class="pt-3 border-t border-sub">
+              <div class="text-xs font-semibold mb-2">Your Saved Alert Rules (<span id="saved-rules-count">0</span>)</div>
+              <div id="saved-rules-list" class="space-y-2 text-xs text-sec">
+                <p class="text-mut">No saved rules yet. Configure and save a rule on the left.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 16. CAREER RESOURCES & PHASED ARCHITECTURE -->
+      <section id="resources" class="space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-cyan-400">Candidate Empowerment</span>
+            <h2 class="text-xl sm:text-2xl font-bold tracking-tight">Career Resources &amp; Official Portal Directory</h2>
+          </div>
+          <div class="flex flex-wrap gap-1.5 text-xs">
+            <button type="button" class="res-tab px-3 py-1.5 rounded-lg font-semibold btn-primary" data-tab="portals">Official Portals</button>
+            <button type="button" class="res-tab px-3 py-1.5 rounded-lg font-semibold glass text-sec" data-tab="checklist">Verification Guide</button>
+            <button type="button" class="res-tab px-3 py-1.5 rounded-lg font-semibold glass text-sec" data-tab="roadmap">Phased Build Plan</button>
+          </div>
+        </div>
+
+        <div id="res-panel-portals" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <a href="https://upsc.gov.in" target="_blank" rel="noopener noreferrer" class="glass glass-hover rounded-xl p-4 block">
+            <div class="flex items-center justify-between text-cyan-400 mb-1.5">
+              <span class="font-bold text-sm">UPSC Official Portal</span>
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </div>
+            <p class="text-xs text-sec">Civil Services, ESE, CDS, NDA &amp; official corrigenda (upsc.gov.in).</p>
+          </a>
+          <a href="https://ssc.gov.in" target="_blank" rel="noopener noreferrer" class="glass glass-hover rounded-xl p-4 block">
+            <div class="flex items-center justify-between text-cyan-400 mb-1.5">
+              <span class="font-bold text-sm">SSC Official Portal</span>
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </div>
+            <p class="text-xs text-sec">CGL, CHSL, JE, MTS exams &amp; exam calendar (ssc.gov.in).</p>
+          </a>
+          <a href="https://kpsc.kar.nic.in" target="_blank" rel="noopener noreferrer" class="glass glass-hover rounded-xl p-4 block">
+            <div class="flex items-center justify-between text-cyan-400 mb-1.5">
+              <span class="font-bold text-sm">KPSC Karnataka</span>
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </div>
+            <p class="text-xs text-sec">Karnataka state gazetted &amp; technical recruitment (kpsc.kar.nic.in).</p>
+          </a>
+          <a href="https://www.ncs.gov.in" target="_blank" rel="noopener noreferrer" class="glass glass-hover rounded-xl p-4 block">
+            <div class="flex items-center justify-between text-cyan-400 mb-1.5">
+              <span class="font-bold text-sm">National Career Service</span>
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </div>
+            <p class="text-xs text-sec">Ministry of Labour verified national job &amp; skill portal (ncs.gov.in).</p>
+          </a>
+          <a href="https://www.isro.gov.in/Careers.html" target="_blank" rel="noopener noreferrer" class="glass glass-hover rounded-xl p-4 block">
+            <div class="flex items-center justify-between text-cyan-400 mb-1.5">
+              <span class="font-bold text-sm">ISRO Careers</span>
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </div>
+            <p class="text-xs text-sec">Scientist/Engineer recruitment &amp; student internships (isro.gov.in).</p>
+          </a>
+          <a href="https://www.apprenticeshipindia.gov.in" target="_blank" rel="noopener noreferrer" class="glass glass-hover rounded-xl p-4 block">
+            <div class="flex items-center justify-between text-cyan-400 mb-1.5">
+              <span class="font-bold text-sm">NAPS / Apprenticeship India</span>
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </div>
+            <p class="text-xs text-sec">Official Government of India apprenticeship portal.</p>
+          </a>
+          <a href="https://www.ibps.in" target="_blank" rel="noopener noreferrer" class="glass glass-hover rounded-xl p-4 block">
+            <div class="flex items-center justify-between text-cyan-400 mb-1.5">
+              <span class="font-bold text-sm">IBPS Banking Portal</span>
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </div>
+            <p class="text-xs text-sec">Public sector bank PO, Clerk, SO &amp; RRB notifications (ibps.in).</p>
+          </a>
+          <a href="https://employmentnews.gov.in" target="_blank" rel="noopener noreferrer" class="glass glass-hover rounded-xl p-4 block">
+            <div class="flex items-center justify-between text-cyan-400 mb-1.5">
+              <span class="font-bold text-sm">Employment News</span>
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </div>
+            <p class="text-xs text-sec">Publications Division official weekly employment journal.</p>
+          </a>
+        </div>
+
+        <div id="res-panel-checklist" class="hidden glass rounded-2xl p-5 sm:p-6">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="p-4 rounded-xl bg-blue-500/10 border border-blue-500/20">
+              <h4 class="font-bold text-sm text-blue-400 mb-1.5">1. Verify Domain Authenticity</h4>
+              <p class="text-xs text-sec">Always confirm government notices end in <code class="text-cyan-400">.gov.in</code>, <code class="text-cyan-400">.nic.in</code>, or official institutional domains before paying application fees.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-violet-500/10 border border-violet-500/20">
+              <h4 class="font-bold text-sm text-violet-400 mb-1.5">2. Check Corrigendum Version</h4>
+              <p class="text-xs text-sec">Inspect the Corrigendum Timeline before applying — age cutoffs, vacancy counts, and closing dates frequently change via official addenda.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/20">
+              <h4 class="font-bold text-sm text-emerald-400 mb-1.5">3. Privacy-First Applications</h4>
+              <p class="text-xs text-sec">Bharat Career AI never collects fees or Aadhaar/PAN details. Applications always happen directly on the employer's official portal.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="res-panel-roadmap" class="hidden glass rounded-2xl p-5 sm:p-6">
+          <div class="grid grid-cols-1 md:grid-cols-4 gap-3 text-xs">
+            <div class="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30">
+              <div class="font-bold text-emerald-400 mb-1">Phase 1 (Active Now)</div>
+              <p class="text-sec">Futuristic UI, Dark/Light themes, AI intent search, 16 homepage modules, Corrigendum diff modal, Smart Alert simulator, Free public access.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-blue-500/10 border border-blue-500/25">
+              <div class="font-bold text-blue-400 mb-1">Phase 2 (Next)</div>
+              <p class="text-sec">FastAPI / Node.js REST API, PostgreSQL + pgvector schema, official portal RSS/PDF ingestion pipeline, and checksum-based corrigendum diff engine.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-violet-500/10 border border-violet-500/25">
+              <div class="font-bold text-violet-400 mb-1">Phase 3</div>
+              <p class="text-sec">Semantic vector search, automated Employment News factual summarizer, email/WhatsApp/Telegram smart alert workers with strict sector isolation.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-cyan-500/10 border border-cyan-500/25">
+              <div class="font-bold text-cyan-400 mb-1">Phase 4</div>
+              <p class="text-sec">Optional SSO profiles, multilingual Indian language support (Kannada, Hindi, Tamil, etc.), and public transparency &amp; verification audit logs.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-sub mt-12 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sec">
+      <div class="flex items-center gap-2">
+        <span class="font-extrabold text-sm text-cyan-400">BHARAT CAREER AI</span>
+        <span>•</span>
+        <span>Discover Opportunities. Build Your Future.</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-4">
+        <span>Free Public Access</span>
+        <span>•</span>
+        <span>Official-Source Verification First</span>
+        <span>•</span>
+        <span>Phase 1 Prototype</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- VACANCY DETAIL & CORRIGENDUM VERIFICATION MODAL -->
+  <div id="vacancy-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-5 sm:p-6 relative">
+      <button id="btn-close-vacancy-modal" type="button" class="absolute top-4 right-4 p-2 rounded-lg glass text-sec hover:text-cyan-400" aria-label="Close modal">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+      <div id="vacancy-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- SAVED OPPORTUNITIES DRAWER -->
+  <div id="saved-drawer" class="hidden fixed inset-0 z-50 bg-slate-950/65 backdrop-blur-sm flex justify-end">
+    <div class="glass w-full max-w-md h-full p-5 flex flex-col">
+      <div class="flex items-center justify-between pb-3 border-b border-sub">
+        <h3 class="font-bold text-base flex items-center gap-2">
+          <i data-lucide="bookmark" class="w-4 h-4 text-cyan-400"></i>
+          Saved Opportunities
+        </h3>
+        <button id="btn-close-saved-drawer" type="button" class="p-1.5 rounded-lg glass text-sec hover:text-cyan-400" aria-label="Close saved drawer">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div id="saved-drawer-list" class="flex-1 overflow-y-auto py-3 space-y-3"></div>
+    </div>
+  </div>
+
+  <!-- OPTIONAL SIGN-IN / PROFILE MODAL -->
+  <div id="profile-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass rounded-2xl max-w-md w-full p-6 relative">
+      <button id="btn-close-profile-modal" type="button" class="absolute top-4 right-4 p-1.5 rounded-lg glass text-sec hover:text-cyan-400" aria-label="Close profile modal">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+      <div class="flex items-center gap-2 text-emerald-400 text-xs font-semibold mb-2">
+        <i data-lucide="unlock" class="w-4 h-4"></i> Registration is 100% Optional
+      </div>
+      <h3 class="font-bold text-lg">Personalize Your Career Radar</h3>
+      <p class="text-xs text-sec mt-1">You can search every vacancy, inspect corrigenda, and access official links without signing in. Create a local profile only if you want to sync saved jobs and preferences.</p>
+
+      <form id="profile-form" class="mt-4 space-y-3">
+        <div>
+          <label class="block text-xs font-semibold mb-1">Display Name</label>
+          <input id="profile-name-input" type="text" required placeholder="e.g. Aarav Sharma" class="input-field w-full px-3 py-2 rounded-xl text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold mb-1">Primary State</label>
+          <select id="profile-state-input" class="input-field w-full px-3 py-2 rounded-xl text-sm">
+            <option value="Karnataka">Karnataka</option>
+            <option value="All India">All India</option>
+            <option value="Maharashtra">Maharashtra</option>
+            <option value="Delhi NCR">Delhi NCR</option>
+            <option value="Tamil Nadu">Tamil Nadu</option>
+            <option value="Telangana">Telangana</option>
+            <option value="Uttar Pradesh">Uttar Pradesh</option>
+            <option value="Gujarat">Gujarat</option>
+          </select>
+        </div>
+        <div class="flex gap-2 pt-2">
+          <button type="submit" class="btn-primary flex-1 py-2.5 rounded-xl text-sm font-semibold">Save Local Profile</button>
+          <button id="btn-signout-profile" type="button" class="hidden glass px-3 py-2.5 rounded-xl text-xs font-semibold text-rose-400">Sign Out</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 glass px-4 py-3 rounded-xl border border-cyan-400/40 text-xs sm:text-sm font-medium shadow-2xl flex items-center gap-2">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+    <span id="toast-msg"></span>
+  </div>
+
+  <script>
+    // =========================================================================
+    // PHASE 1: SIMULATED VERIFIED RECRUITMENT DATABASE & API LAYER
+    // =========================================================================
+    const JOBS_DB = [
+      {
+        id: "kpsc-ae-2026",
+        title: "Assistant Engineer (Civil & Mechanical) — Group B",
+        organization: "Karnataka Public Service Commission (KPSC)",
+        sector: "Government",
+        subSector: "State Govt",
+        state: "Karnataka",
+        qualification: "B.Tech / B.E.",
+        industry: "Engineering & Core",
+        vacanciesCount: 412,
+        salaryRange: "₹43,100 – ₹83,900 / month",
+        publishedDate: "2026-12-22",
+        closingDate: "2027-01-12",
+        daysLeft: 12,
+        trending: true,
+        featured: true,
+        officialPortalName: "KPSC Official Portal",
+        officialPortalDomain: "kpsc.kar.nic.in",
+        notificationRef: "PSC 1 RTB-2/2026-27",
+        notificationUrl: "https://kpsc.kar.nic.in",
+        applyUrl: "https://kpsc.kar.nic.in",
+        lastVerified: "Today, 10:15 AM IST",
+        summary: "Direct recruitment for Group-B Assistant Engineers across Karnataka PWD and Water Resources departments.",
+        tags: ["karnataka", "govt", "government", "engineering", "civil", "mechanical", "kpsc", "btech", "state"],
+        corrigenda: [
+          {
+            version: "v1.1 (Corrigendum I)",
+            date: "2026-12-29",
+            type: "Deadline Extended",
+            previousValue: "Last date: 2027-01-05 (11:45 PM)",
+            revisedValue: "Last date: 2027-01-12 (11:45 PM)",
+            summary: "Application window extended by 7 days due to server maintenance; upper age relaxation clarified for in-service candidates.",
+            sourceRef: "KPSC/CORR/2026-184"
+          }
+        ]
+      },
+      {
+        id: "upsc-ese-2027",
+        title: "Engineering Services Examination (ESE) — Class I Officers",
+        organization: "Union Public Service Commission (UPSC)",
+        sector: "Government",
+        subSector: "Central Govt",
+        state: "All India",
+        qualification: "B.Tech / B.E.",
+        industry: "Engineering & Core",
+        vacanciesCount: 385,
+        salaryRange: "Level 10 (₹56,100 – ₹1,77,500)",
+        publishedDate: "2026-12-18",
+        closingDate: "2027-01-04",
+        daysLeft: 4,
+        trending: true,
+        featured: false,
+        officialPortalName: "UPSC Online Portal",
+        officialPortalDomain: "upsc.gov.in",
+        notificationRef: "Exam Notice No. 01/2027-ENGG",
+        notificationUrl: "https://upsc.gov.in",
+        applyUrl: "https://upsconline.nic.in",
+        lastVerified: "Today, 09:40 AM IST",
+        summary: "Combined competitive examination for Civil, Mechanical, Electrical, and Electronics & Telecom Engineering cadres across Central Ministries.",
+        tags: ["upsc", "central", "govt", "government", "engineering", "ese", "all india", "btech"],
+        corrigenda: [
+          {
+            version: "v1.1 (Addendum)",
+            date: "2026-12-27",
+            type: "Vacancies Increased",
+            previousValue: "320 tentative vacancies",
+            revisedValue: "385 confirmed vacancies (+65 IRMS posts)",
+            summary: "Additional Indian Railway Management Service (IRMS) technical posts included in the 2027 ESE cycle.",
+            sourceRef: "UPSC/ADD/ESE-2027/02"
+          }
+        ]
+      },
+      {
+        id: "ssc-cgl-2027",
+        title: "Combined Graduate Level (CGL) — Group B & C Posts",
+        organization: "Staff Selection Commission (SSC)",
+        sector: "Government",
+        subSector: "Central Govt",
+        state: "All India",
+        qualification: "Any Graduate",
+        industry: "Civil Services & Admin",
+        vacanciesCount: 14580,
+        salaryRange: "Level 4 to Level 8 (₹25,500 – ₹1,51,100)",
+        publishedDate: "2026-12-28",
+        closingDate: "2027-01-28",
+        daysLeft: 28,
+        trending: true,
+        featured: false,
+        officialPortalName: "SSC Official Portal",
+        officialPortalDomain: "ssc.gov.in",
+        notificationRef: "F.No. HQ-CGL/2027-01",
+        notificationUrl: "https://ssc.gov.in",
+        applyUrl: "https://ssc.gov.in",
+        lastVerified: "Today, 10:50 AM IST",
+        summary: "Recruitment for Inspector (Income Tax, Customs, GST), Assistant Section Officer, Auditor, and Junior Statistical Officer posts.",
+        tags: ["ssc", "cgl", "govt", "government", "graduate", "central", "all india", "admin"],
+        corrigenda: []
+      },
+      {
+        id: "ibps-po-2027",
+        title: "Probationary Officer / Management Trainee (CRP PO/MT)",
+        organization: "Institute of Banking Personnel Selection (IBPS)",
+        sector: "Government",
+        subSector: "Banking",
+        state: "All India",
+        qualification: "Any Graduate",
+        industry: "Banking & Finance",
+        vacanciesCount: 4455,
+        salaryRange: "₹48,480 Basic + Allowances",
+        publishedDate: "2026-12-20",
+        closingDate: "2027-01-05",
+        daysLeft: 5,
+        trending: false,
+        featured: false,
+        officialPortalName: "IBPS Official Website",
+        officialPortalDomain: "ibps.in",
+        notificationRef: "CRP-PO/MT-XVI/2026-27",
+        notificationUrl: "https://www.ibps.in",
+        applyUrl: "https://www.ibps.in",
+        lastVerified: "Today, 08:30 AM IST",
+        summary: "Common Recruitment Process for Probationary Officers across 11 participating Public Sector Banks.",
+        tags: ["ibps", "bank", "banking", "po", "govt", "government", "graduate", "finance"],
+        corrigenda: []
+      },
+      {
+        id: "rrb-tech-2027",
+        title: "Railway Technician Grade I (Signal) & Grade III",
+        organization: "Railway Recruitment Boards (RRB)",
+        sector: "Government",
+        subSector: "Central Govt",
+        state: "All India",
+        qualification: "Diploma / ITI",
+        industry: "Railways & Transport",
+        vacanciesCount: 9144,
+        salaryRange: "Level 2 & Level 5 (₹19,900 – ₹92,300)",
+        publishedDate: "2026-12-24",
+        closingDate: "2027-01-20",
+        daysLeft: 20,
+        trending: true,
+        featured: false,
+        officialPortalName: "RRB Chandigarh / National",
+        officialPortalDomain: "rrbcdg.gov.in",
+        notificationRef: "CEN No. 02/2026-TECH",
+        notificationUrl: "https://www.rrbcdg.gov.in",
+        applyUrl: "https://www.rrbcdg.gov.in",
+        lastVerified: "Today, 11:00 AM IST",
+        summary: "Centralized employment notice for Technical Signal & Workshop Technicians across all 21 Railway Recruitment Boards.",
+        tags: ["rrb", "railway", "railways", "technician", "diploma", "iti", "govt", "government"],
+        corrigenda: [
+          {
+            version: "v1.1 (Corrigendum)",
+            date: "2026-12-30",
+            type: "Eligibility Clarified",
+            previousValue: "B.Sc Physics/Electronics only for Grade I",
+            revisedValue: "B.Sc / 3-Year Diploma in ECE/CS/IT also eligible",
+            summary: "Clarified equivalent three-year engineering diploma eligibility for Technician Grade I (Signal).",
+            sourceRef: "RRB/CEN-02/CORR-1"
+          }
+        ]
+      },
+      {
+        id: "uppsc-ro-2027",
+        title: "Review Officer (RO) & Assistant Review Officer (ARO)",
+        organization: "Uttar Pradesh Public Service Commission (UPPSC)",
+        sector: "Government",
+        subSector: "State Govt",
+        state: "Uttar Pradesh",
+        qualification: "Any Graduate",
+        industry: "Civil Services & Admin",
+        vacanciesCount: 620,
+        salaryRange: "Level 7 & Level 8 (₹44,900 – ₹1,51,100)",
+        publishedDate: "2026-12-26",
+        closingDate: "2027-01-22",
+        daysLeft: 22,
+        trending: false,
+        featured: false,
+        officialPortalName: "UPPSC Prayagraj",
+        officialPortalDomain: "uppsc.up.nic.in",
+        notificationRef: "Advt. No. A-7/E-1/2026",
+        notificationUrl: "https://uppsc.up.nic.in",
+        applyUrl: "https://uppsc.up.nic.in",
+        lastVerified: "Today, 09:10 AM IST",
+        summary: "Secretariat and Revenue Board recruitment for Review Officers and Assistant Review Officers in Uttar Pradesh.",
+        tags: ["uppsc", "uttar pradesh", "up", "govt", "government", "state", "graduate"],
+        corrigenda: []
+      },
+      {
+        id: "ongc-gt-2027",
+        title: "Graduate Trainee (Engineering & Geosciences via GATE)",
+        organization: "Oil and Natural Gas Corporation (ONGC — Maharatna PSU)",
+        sector: "PSU",
+        subSector: "Maharatna PSU",
+        state: "Gujarat",
+        qualification: "B.Tech / B.E.",
+        industry: "Energy & PSUs",
+        vacanciesCount: 510,
+        salaryRange: "E1 Grade (₹60,000 – ₹1,80,000 + Perks)",
+        publishedDate: "2026-12-27",
+        closingDate: "2027-01-18",
+        daysLeft: 18,
+        trending: false,
+        featured: true,
+        officialPortalName: "ONGC Recruitment Portal",
+        officialPortalDomain: "ongcindia.com",
+        notificationRef: "Advt. No. 03/2026 (R&P)",
+        notificationUrl: "https://www.ongcindia.com",
+        applyUrl: "https://www.ongcindia.com",
+        lastVerified: "Today, 10:05 AM IST",
+        summary: "E1-level executive hiring in Mechanical, Petroleum, Electrical, Instrumentation, and Geology disciplines using valid GATE scores.",
+        tags: ["ongc", "psu", "gate", "engineering", "gujarat", "energy", "btech"],
+        corrigenda: [
+          {
+            version: "v1.1 (Corrigendum)",
+            date: "2026-12-30",
+            type: "Cutoff Date Revised",
+            previousValue: "Age calculation cutoff: 2026-07-31",
+            revisedValue: "Age calculation cutoff: 2026-12-31",
+            summary: "Age calculation reference date updated to December 31, 2026 across all E1 disciplines.",
+            sourceRef: "ONGC/RP/CORR-2026/09"
+          }
+        ]
+      },
+      {
+        id: "ntpc-et-2027",
+        title: "Executive Trainee — Electrical, Mechanical & C&I",
+        organization: "NTPC Limited (Maharatna PSU)",
+        sector: "PSU",
+        subSector: "Maharatna PSU",
+        state: "Delhi NCR",
+        qualification: "B.Tech / B.E.",
+        industry: "Energy & PSUs",
+        vacanciesCount: 495,
+        salaryRange: "₹40,000 – ₹1,40,000 (E1 Scale)",
+        publishedDate: "2026-12-21",
+        closingDate: "2027-01-06",
+        daysLeft: 6,
+        trending: false,
+        featured: false,
+        officialPortalName: "NTPC Careers",
+        officialPortalDomain: "careers.ntpc.co.in",
+        notificationRef: "Advt. No. 14/26",
+        notificationUrl: "https://careers.ntpc.co.in",
+        applyUrl: "https://careers.ntpc.co.in",
+        lastVerified: "Today, 09:20 AM IST",
+        summary: "Engineering Executive Trainee intake for India's largest integrated power utility across thermal and renewable projects.",
+        tags: ["ntpc", "psu", "gate", "engineering", "delhi", "energy", "btech"],
+        corrigenda: []
+      },
+      {
+        id: "tcs-ai-2027",
+        title: "AI & Cloud Systems Engineer (Bengaluru Tech Hub)",
+        organization: "Tata Consultancy Services (TCS)",
+        sector: "Private",
+        subSector: "Private Tech",
+        state: "Karnataka",
+        qualification: "B.Tech / B.E.",
+        industry: "IT & AI",
+        vacanciesCount: 180,
+        salaryRange: "₹12 – ₹22 LPA",
+        publishedDate: "2026-12-29",
+        closingDate: "2027-01-25",
+        daysLeft: 25,
+        trending: false,
+        featured: false,
+        officialPortalName: "TCS Official Careers",
+        officialPortalDomain: "tcs.com/careers",
+        notificationRef: "TCS-BLR-AI-2027-09",
+        notificationUrl: "https://www.tcs.com/careers",
+        applyUrl: "https://www.tcs.com/careers",
+        lastVerified: "Today, 10:45 AM IST",
+        summary: "Production LLM evaluation, distributed cloud architecture, and enterprise AI deployment roles based in Bengaluru.",
+        tags: ["tcs", "private", "karnataka", "bengaluru", "ai", "cloud", "it", "software", "btech"],
+        corrigenda: []
+      },
+      {
+        id: "infosys-arch-2027",
+        title: "Full-Stack Cloud & Data Platform Engineer",
+        organization: "Infosys Limited",
+        sector: "Private",
+        subSector: "Private Tech",
+        state: "Maharashtra",
+        qualification: "B.Tech / B.E.",
+        industry: "IT & AI",
+        vacanciesCount: 140,
+        salaryRange: "₹10 – ₹19 LPA",
+        publishedDate: "2026-12-28",
+        closingDate: "2027-01-24",
+        daysLeft: 24,
+        trending: false,
+        featured: false,
+        officialPortalName: "Infosys Careers",
+        officialPortalDomain: "infosys.com/careers",
+        notificationRef: "INFY-PNQ-FS-442",
+        notificationUrl: "https://www.infosys.com/careers",
+        applyUrl: "https://www.infosys.com/careers",
+        lastVerified: "Today, 09:55 AM IST",
+        summary: "TypeScript, Python, and Kubernetes platform engineering roles at Infosys Pune and Bengaluru delivery campuses.",
+        tags: ["infosys", "private", "maharashtra", "pune", "it", "software", "fullstack"],
+        corrigenda: []
+      },
+      {
+        id: "tata-semi-2027",
+        title: "Semiconductor Fab Process & Yield Engineer",
+        organization: "Tata Electronics Pvt. Ltd.",
+        sector: "Private",
+        subSector: "Private Core",
+        state: "Tamil Nadu",
+        qualification: "Postgraduate / M.Tech",
+        industry: "Engineering & Core",
+        vacanciesCount: 95,
+        salaryRange: "₹14 – ₹26 LPA",
+        publishedDate: "2026-12-25",
+        closingDate: "2027-01-15",
+        daysLeft: 15,
+        trending: false,
+        featured: false,
+        officialPortalName: "Tata Electronics Careers",
+        officialPortalDomain: "tataelectronics.co.in",
+        notificationRef: "TEPL-FAB-2027-11",
+        notificationUrl: "https://www.tataelectronics.co.in",
+        applyUrl: "https://www.tataelectronics.co.in",
+        lastVerified: "Today, 08:50 AM IST",
+        summary: "Lithography, etch, and semiconductor packaging reliability engineering roles supporting India's domestic chip ecosystem.",
+        tags: ["tata", "semiconductor", "private", "tamil nadu", "mtech", "engineering", "core"],
+        corrigenda: []
+      },
+      {
+        id: "google-swe-blr",
+        title: "Software Engineer — Machine Learning Infrastructure",
+        organization: "Google India (Bengaluru & Hyderabad)",
+        sector: "Private",
+        subSector: "Private Tech",
+        state: "Telangana",
+        qualification: "B.Tech / B.E.",
+        industry: "IT & AI",
+        vacanciesCount: 45,
+        salaryRange: "Competitive + Equity",
+        publishedDate: "2026-12-30",
+        closingDate: "2027-01-30",
+        daysLeft: 30,
+        trending: false,
+        featured: false,
+        officialPortalName: "Google Careers",
+        officialPortalDomain: "careers.google.com",
+        notificationRef: "GOOG-IN-MLI-2027",
+        notificationUrl: "https://careers.google.com",
+        applyUrl: "https://careers.google.com",
+        lastVerified: "Today, 11:05 AM IST",
+        summary: "Build large-scale distributed training and inference systems across Hyderabad and Bengaluru engineering sites.",
+        tags: ["google", "private", "telangana", "hyderabad", "ai", "ml", "it", "software"],
+        corrigenda: []
+      },
+      {
+        id: "hal-apprentice-2027",
+        title: "Graduate & Diploma Aerospace Apprenticeship (NATS)",
+        organization: "Hindustan Aeronautics Limited (HAL — Bengaluru)",
+        sector: "Apprenticeship",
+        subSector: "Defence PSU",
+        state: "Karnataka",
+        qualification: "Diploma / ITI",
+        industry: "Space & Defence",
+        vacanciesCount: 325,
+        salaryRange: "₹9,000 – ₹12,000 Stipend / month",
+        publishedDate: "2026-12-23",
+        closingDate: "2027-01-07",
+        daysLeft: 7,
+        trending: false,
+        featured: true,
+        officialPortalName: "NATS / HAL Official",
+        officialPortalDomain: "apprenticeshipindia.gov.in",
+        notificationRef: "HAL/TTI/APP/2026-27",
+        notificationUrl: "https://www.apprenticeshipindia.gov.in",
+        applyUrl: "https://www.apprenticeshipindia.gov.in",
+        lastVerified: "Today, 09:30 AM IST",
+        summary: "One-year statutory apprenticeship training in Aeronautical, Avionics, Mechanical, and Electronics divisions at HAL Bengaluru.",
+        tags: ["hal", "apprenticeship", "karnataka", "bengaluru", "diploma", "iti", "defence", "aerospace"],
+        corrigenda: []
+      },
+      {
+        id: "iocl-apprentice-2027",
+        title: "Trade & Technician Apprentice — Refineries Division",
+        organization: "Indian Oil Corporation Limited (IOCL)",
+        sector: "Apprenticeship",
+        subSector: "Maharatna PSU",
+        state: "All India",
+        qualification: "10th / 12th Pass",
+        industry: "Energy & PSUs",
+        vacanciesCount: 1620,
+        salaryRange: "As per Apprentices Act",
+        publishedDate: "2026-12-19",
+        closingDate: "2027-01-03",
+        daysLeft: 3,
+        trending: false,
+        featured: false,
+        officialPortalName: "IOCL Careers",
+        officialPortalDomain: "iocl.com",
+        notificationRef: "IOCL/REF/APP/2026-II",
+        notificationUrl: "https://iocl.com",
+        applyUrl: "https://iocl.com",
+        lastVerified: "Today, 10:10 AM IST",
+        summary: "Pan-India Trade, Technician, and Data Entry Operator apprenticeship seats across IOCL refinery units.",
+        tags: ["iocl", "apprenticeship", "10th", "12th", "iti", "all india", "psu", "energy"],
+        corrigenda: []
+      },
+      {
+        id: "isro-intern-2027",
+        title: "ISRO URSC Satellite Systems Student Internship",
+        organization: "ISRO — U R Rao Satellite Centre (Bengaluru)",
+        sector: "Internship",
+        subSector: "Space Agency",
+        state: "Karnataka",
+        qualification: "B.Tech / B.E.",
+        industry: "Space & Defence",
+        vacanciesCount: 120,
+        salaryRange: "Certificate + Research Mentorship",
+        publishedDate: "2026-12-29",
+        closingDate: "2027-01-19",
+        daysLeft: 19,
+        trending: false,
+        featured: true,
+        officialPortalName: "ISRO Careers & Internships",
+        officialPortalDomain: "isro.gov.in",
+        notificationRef: "ISRO/URSC/INT/2027-S1",
+        notificationUrl: "https://www.isro.gov.in/Careers.html",
+        applyUrl: "https://www.isro.gov.in/Careers.html",
+        lastVerified: "Today, 10:30 AM IST",
+        summary: "Guided project internships in spacecraft propulsion, embedded flight software, RF communications, and AI payload analytics.",
+        tags: ["isro", "internship", "karnataka", "bengaluru", "space", "research", "btech", "student"],
+        corrigenda: []
+      },
+      {
+        id: "meity-intern-2027",
+        title: "Digital India & AI Governance Policy Internship",
+        organization: "Ministry of Electronics & IT (MeitY)",
+        sector: "Internship",
+        subSector: "Central Ministry",
+        state: "Delhi NCR",
+        qualification: "Any Graduate",
+        industry: "IT & AI",
+        vacanciesCount: 65,
+        salaryRange: "₹10,000 / month Token Stipend",
+        publishedDate: "2026-12-26",
+        closingDate: "2027-01-14",
+        daysLeft: 14,
+        trending: false,
+        featured: false,
+        officialPortalName: "MeitY Official Portal",
+        officialPortalDomain: "meity.gov.in",
+        notificationRef: "MeitY/DI-INT/2027-W",
+        notificationUrl: "https://www.meity.gov.in",
+        applyUrl: "https://www.meity.gov.in",
+        lastVerified: "Today, 09:00 AM IST",
+        summary: "Hands-on internship on Digital Public Infrastructure (DPI), cybersecurity standards, and IndiaAI mission initiatives.",
+        tags: ["meity", "internship", "delhi", "ai", "policy", "govt", "graduate"],
+        corrigenda: []
+      },
+      {
+        id: "iisc-ra-2027",
+        title: "Research Associate — Autonomous Robotics & AI Systems",
+        organization: "Indian Institute of Science (IISc Bengaluru)",
+        sector: "Research",
+        subSector: "Premier Institute",
+        state: "Karnataka",
+        qualification: "PhD / Research",
+        industry: "Research & Academia",
+        vacanciesCount: 18,
+        salaryRange: "₹58,000 – ₹67,000 + HRA",
+        publishedDate: "2026-12-27",
+        closingDate: "2027-01-21",
+        daysLeft: 21,
+        trending: false,
+        featured: true,
+        officialPortalName: "IISc Bengaluru Careers",
+        officialPortalDomain: "iisc.ac.in",
+        notificationRef: "IISc/RBCCPS/RA-2027/04",
+        notificationUrl: "https://www.iisc.ac.in",
+        applyUrl: "https://www.iisc.ac.in",
+        lastVerified: "Today, 10:25 AM IST",
+        summary: "Postdoctoral and senior research associate openings at the Robert Bosch Centre for Cyber-Physical Systems, IISc.",
+        tags: ["iisc", "research", "phd", "karnataka", "bengaluru", "ai", "robotics", "academia"],
+        corrigenda: []
+      },
+      {
+        id: "cern-india-2027",
+        title: "CERN Technical Student & Associate Member Fellowship (India)",
+        organization: "CERN (European Organization for Nuclear Research)",
+        sector: "International",
+        subSector: "Global Research",
+        state: "International",
+        qualification: "Postgraduate / M.Tech",
+        industry: "Research & Academia",
+        vacanciesCount: 30,
+        salaryRange: "CHF 3,452 / month + Travel Allowance",
+        publishedDate: "2026-12-24",
+        closingDate: "2027-01-29",
+        daysLeft: 29,
+        trending: false,
+        featured: true,
+        officialPortalName: "CERN Official Careers",
+        officialPortalDomain: "careers.cern",
+        notificationRef: "CERN-TECH-IN-2027-01",
+        notificationUrl: "https://careers.cern",
+        applyUrl: "https://careers.cern",
+        lastVerified: "Today, 11:10 AM IST",
+        summary: "Open to Indian nationals (India is an Associate Member State of CERN) in Applied Physics, Computing, Electronics, and Mechanical Engineering.",
+        tags: ["cern", "international", "global", "research", "mtech", "india", "fellowship", "abroad"],
+        corrigenda: []
+      }
+    ];
+
+    const EMPLOYMENT_NEWS_DIGEST = [
+      {
+        issue: "Vol. LI • No. 39 (Factual Summary)",
+        title: "UPSC Engineering Services (ESE) & IRMS Technical Addendum",
+        ref: "EN/2026/39/01",
+        summary: "385 Class-I technical officer posts across Civil, Mechanical, Electrical & E&T disciplines. Official addendum added 65 IRMS posts.",
+        portalUrl: "https://upsc.gov.in",
+        jobId: "upsc-ese-2027"
+      },
+      {
+        issue: "Vol. LI • No. 39 (Factual Summary)",
+        title: "RRB Centralized Technician Grade I & III Drive (9,144 Posts)",
+        ref: "EN/2026/39/14",
+        summary: "Nationwide technical recruitment across 21 RRBs for ITI, Diploma, and B.Sc candidates. Corrigendum clarifies 3-year Diploma equivalence.",
+        portalUrl: "https://www.rrbcdg.gov.in",
+        jobId: "rrb-tech-2027"
+      },
+      {
+        issue: "Vol. LI • No. 39 (Factual Summary)",
+        title: "IOCL Refineries Trade & Technician Apprenticeships (1,620 Seats)",
+        ref: "EN/2026/39/27",
+        summary: "Statutory apprenticeship seats open across Indian Oil refinery units for 10th/12th, ITI, and Diploma holders. Closing in 3 days.",
+        portalUrl: "https://iocl.com",
+        jobId: "iocl-apprentice-2027"
+      }
+    ];
+
+    // =========================================================================
+    // APPLICATION STATE (In-Memory + Safe LocalStorage Persistence)
+    // =========================================================================
+    const state = {
+      theme: "dark",
+      query: "",
+      sector: "ALL",
+      stateFilter: "ALL",
+      qualification: "ALL",
+      industry: "ALL",
+      sortBy: "relevance",
+      corrigendumOnly: false,
+      savedIds: [],
+      alertRules: [],
+      profile: null,
+      chartMode: "sector",
+      chartInstance: null
+    };
+
+    function safeLoadStorage(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function safeSaveStorage(key, val) {
+      try {
+        localStorage.setItem(key, JSON.stringify(val));
+      } catch (e) { /* Ignore sandbox storage restrictions */ }
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      const msg = document.getElementById("toast-msg");
+      if (!toast || !msg) return;
+      msg.textContent = message;
+      toast.classList.remove("hidden");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => toast.classList.add("hidden"), 3200);
+    }
+
+    // =========================================================================
+    // AI NATURAL LANGUAGE INTENT PARSER
+    // =========================================================================
+    function parseAIIntent(rawQuery) {
+      const q = (rawQuery || "").trim().toLowerCase();
+      const parsed = { keywords: [], detectedState: null, detectedSector: null, detectedQual: null, wantsCorrigendum: false, wantsClosingSoon: false };
+      if (!q) return parsed;
+
+      const stateMap = {
+        "karnataka": "Karnataka", "bengaluru": "Karnataka", "bangalore": "Karnataka",
+        "maharashtra": "Maharashtra", "pune": "Maharashtra", "mumbai": "Maharashtra",
+        "delhi": "Delhi NCR", "ncr": "Delhi NCR",
+        "tamil nadu": "Tamil Nadu", "chennai": "Tamil Nadu",
+        "telangana": "Telangana", "hyderabad": "Telangana",
+        "uttar pradesh": "Uttar Pradesh", "uppsc": "Uttar Pradesh",
+        "gujarat": "Gujarat", "international": "International", "abroad": "International", "global": "International", "cern": "International"
+      };
+      for (const [k, v] of Object.entries(stateMap)) {
+        if (q.includes(k)) { parsed.detectedState = v; break; }
+      }
+
+      const sectorMap = {
+        "govt": "Government", "government": "Government", "sarkari": "Government", "upsc": "Government", "ssc": "Government", "kpsc": "Government", "rrb": "Government", "ibps": "Government",
+        "psu": "PSU", "ongc": "PSU", "ntpc": "PSU", "gate": "PSU",
+        "private": "Private", "tcs": "Private", "infosys": "Private", "google": "Private",
+        "apprentice": "Apprenticeship", "apprenticeship": "Apprenticeship", "nats": "Apprenticeship",
+        "intern": "Internship", "internship": "Internship",
+        "research": "Research", "phd": "Research", "iisc": "Research",
+        "international": "International", "global": "International", "abroad": "International"
+      };
+      for (const [k, v] of Object.entries(sectorMap)) {
+        if (q.includes(k)) { parsed.detectedSector = v; break; }
+      }
+
+      if (q.includes("b.tech") || q.includes("btech") || q.includes("engineering")) parsed.detectedQual = "B.Tech / B.E.";
+      else if (q.includes("m.tech") || q.includes("mtech") || q.includes("postgraduate")) parsed.detectedQual = "Postgraduate / M.Tech";
+      else if (q.includes("diploma") || q.includes("iti")) parsed.detectedQual = "Diploma / ITI";
+      else if (q.includes("phd")) parsed.detectedQual = "PhD / Research";
+      else if (q.includes("10th") || q.includes("12th")) parsed.detectedQual = "10th / 12th Pass";
+
+      if (q.includes("corrigendum") || q.includes("corrigenda") || q.includes("amended") || q.includes("extended")) {
+        parsed.wantsCorrigendum = true;
+      }
+      if (q.includes("closing soon") || q.includes("urgent") || q.includes("deadline")) {
+        parsed.wantsClosingSoon = true;
+      }
+
+      parsed.keywords = q.split(/\s+/).filter(w => w.length > 1 && !["jobs", "job", "vacancies", "vacancy", "in", "for", "and", "of", "the"].includes(w));
+      return parsed;
+    }
+
+    function getFilteredJobs() {
+      const intent = parseAIIntent(state.query);
+
+      let list = JOBS_DB.filter(job => {
+        if (state.sector !== "ALL" && job.sector !== state.sector) return false;
+        if (state.stateFilter !== "ALL") {
+          if (state.stateFilter === "All India") {
+            if (job.state !== "All India") return false;
+          } else if (job.state !== state.stateFilter && job.state !== "All India") {
+            return false;
+          }
+        }
+        if (state.qualification !== "ALL" && job.qualification !== state.qualification) return false;
+        if (state.industry !== "ALL" && job.industry !== state.industry) return false;
+        if ((state.corrigendumOnly || intent.wantsCorrigendum) && job.corrigenda.length === 0) return false;
+        if (intent.wantsClosingSoon && job.daysLeft > 10) return false;
+
+        if (state.query.trim()) {
+          const hay = `${job.title} ${job.organization} ${job.sector} ${job.subSector} ${job.state} ${job.qualification} ${job.industry} ${job.summary} ${job.tags.join(" ")}`.toLowerCase();
+          // If AI parsed specific state/sector, allow matching those + remaining keywords
+          if (intent.detectedState && job.state !== intent.detectedState && job.state !== "All India") return false;
+          if (intent.detectedSector && job.sector !== intent.detectedSector) return false;
+          const meaningful = intent.keywords.filter(w => !["corrigendum", "corrigenda", "closing", "soon", "urgent"].includes(w));
+          if (meaningful.length > 0) {
+            const matchedAny = meaningful.some(w => hay.includes(w));
+            if (!matchedAny) return false;
+          }
+        }
+        return true;
+      });
+
+      if (state.sortBy === "closing") list.sort((a, b) => a.daysLeft - b.daysLeft);
+      else if (state.sortBy === "newest") list.sort((a, b) => b.publishedDate.localeCompare(a.publishedDate));
+      else if (state.sortBy === "vacancies") list.sort((a, b) => b.vacanciesCount - a.vacanciesCount);
+      else list.sort((a, b) => (b.trending ? 1 : 0) - (a.trending ? 1 : 0) || a.daysLeft - b.daysLeft);
+
+      return { list, intent };
+    }
+
+    // =========================================================================
+    // RENDERING HELPERS
+    // =========================================================================
+    function sectorBadgeClass(sector) {
+      const map = {
+        Government: "bg-blue-500/15 text-blue-400 border-blue-500/30",
+        PSU: "bg-amber-500/15 text-amber-400 border-amber-500/30",
+        Private: "bg-violet-500/15 text-violet-400 border-violet-500/30",
+        Apprenticeship: "bg-teal-500/15 text-teal-400 border-teal-500/30",
+        Internship: "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+        Research: "bg-indigo-500/15 text-indigo-400 border-indigo-500/30",
+        International: "bg-fuchsia-500/15 text-fuchsia-400 border-fuchsia-500/30"
+      };
+      return map[sector] || "bg-slate-500/15 text-slate-300 border-slate-500/30";
+    }
+
+    function createJobCardHTML(job, extraBadge = "") {
+      const isSaved = state.savedIds.includes(job.id);
+      const hasCorr = job.corrigenda.length > 0;
+      const urgent = job.daysLeft <= 7;
+
+      return `
+        <article class="glass glass-hover rounded-2xl p-4 sm:p-5 flex flex-col justify-between gap-3">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold border ${sectorBadgeClass(job.sector)}">${job.sector}</span>
+                <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 inline-flex items-center gap-1">
+                  <i data-lucide="badge-check" class="w-3 h-3"></i> Verified
+                </span>
+                ${hasCorr ? `<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-violet-500/20 text-violet-300 border border-violet-500/40">Corrigendum</span>` : ""}
+                ${extraBadge}
+              </div>
+              <button type="button" class="btn-toggle-save p-1.5 rounded-lg glass hover:border-cyan-400/50 transition shrink-0" data-id="${job.id}" title="${isSaved ? 'Remove bookmark' : 'Save opportunity'}">
+                <i data-lucide="bookmark" class="w-4 h-4 ${isSaved ? 'text-cyan-400 fill-cyan-400' : 'text-sec'}"></i>
+              </button>
+            </div>
+
+            <h3 class="font-bold text-sm sm:text-base mt-2.5 leading-snug line-clamp-2">${job.title}</h3>
+            <p class="text-xs text-sec mt-1 font-medium">${job.organization}</p>
+
+            <div class="mt-3 grid grid-cols-2 gap-y-1.5 gap-x-2 text-xs text-sec">
+              <div class="flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i><span class="truncate">${job.state}</span></div>
+              <div class="flex items-center gap-1.5"><i data-lucide="graduation-cap" class="w-3.5 h-3.5 text-blue-400 shrink-0"></i><span class="truncate">${job.qualification}</span></div>
+              <div class="flex items-center gap-1.5"><i data-lucide="users" class="w-3.5 h-3.5 text-violet-400 shrink-0"></i><span>${job.vacanciesCount.toLocaleString('en-IN')} Posts</span></div>
+              <div class="flex items-center gap-1.5 ${urgent ? 'text-rose-400 font-semibold' : ''}"><i data-lucide="clock" class="w-3.5 h-3.5 shrink-0"></i><span>${job.daysLeft}d left</span></div>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-sub flex items-center justify-between gap-2">
+            <span class="text-[11px] text-mut truncate" title="Verified Official Domain">${job.officialPortalDomain}</span>
+            <button type="button" class="btn-open-detail px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-600/20 hover:bg-blue-600 text-blue-300 hover:text-white border border-blue-500/30 transition shrink-0" data-id="${job.id}">
+              Inspect &amp; Apply
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderExplorer() {
+      const { list, intent } = getFilteredJobs();
+      const grid = document.getElementById("jobs-grid");
+      const empty = document.getElementById("jobs-empty");
+      const pill = document.getElementById("results-count-pill");
+      const intentBar = document.getElementById("ai-intent-bar");
+      const intentChips = document.getElementById("ai-intent-chips");
+
+      pill.textContent = `${list.length} ${list.length === 1 ? "match" : "matches"}`;
+
+      // Show AI Parsed Intent chips when query or industry filter is active
+      const chips = [];
+      if (intent.detectedState) chips.push(`State: ${intent.detectedState}`);
+      if (intent.detectedSector) chips.push(`Sector: ${intent.detectedSector}`);
+      if (intent.detectedQual) chips.push(`Degree: ${intent.detectedQual}`);
+      if (intent.wantsCorrigendum) chips.push(`Filter: Corrigendum Issued`);
+      if (intent.wantsClosingSoon) chips.push(`Filter: Closing ≤ 10 days`);
+      if (state.industry !== "ALL") chips.push(`Industry: ${state.industry}`);
+
+      if (chips.length > 0) {
+        intentBar.classList.remove("hidden");
+        intentChips.innerHTML = chips.map(c => `<span class="px-2 py-0.5 rounded-md bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">${c}</span>`).join("");
+      } else {
+        intentBar.classList.add("hidden");
+      }
+
+      if (list.length === 0) {
+        grid.innerHTML = "";
+        empty.classList.remove("hidden");
+      } else {
+        empty.classList.add("hidden");
+        grid.innerHTML = list.map(j => createJobCardHTML(j)).join("");
+      }
+      lucide.createIcons();
+    }
+
+    function renderHomepageSections() {
+      // 4. Trending
+      const trending = JOBS_DB.filter(j => j.trending).slice(0, 4);
+      document.getElementById("trending-grid").innerHTML = trending.map(j => `
+        <div class="glass glass-hover rounded-2xl p-4 flex flex-col justify-between gap-2 cursor-pointer btn-open-detail" data-id="${j.id}">
+          <div>
+            <div class="flex items-center justify-between text-[11px] mb-2">
+              <span class="px-2 py-0.5 rounded-md border ${sectorBadgeClass(j.sector)} font-semibold">${j.subSector}</span>
+              <span class="text-cyan-400 font-bold">${j.vacanciesCount.toLocaleString('en-IN')} posts</span>
+            </div>
+            <h3 class="font-bold text-sm leading-snug">${j.title}</h3>
+            <p class="text-xs text-sec mt-1">${j.organization}</p>
+          </div>
+          <div class="flex items-center justify-between text-[11px] text-mut pt-2 border-t border-sub">
+            <span>${j.state}</span>
+            <span class="text-cyan-400 font-semibold">Verify →</span>
+          </div>
+        </div>
+      `).join("");
+
+      // 5. Latest Government
+      const govt = JOBS_DB.filter(j => j.sector === "Government").slice(0, 5);
+      document.getElementById("govt-feed-list").innerHTML = govt.map(j => `
+        <div class="py-3 flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <button type="button" class="btn-open-detail text-left font-semibold text-sm hover:text-cyan-400 transition truncate block w-full" data-id="${j.id}">${j.title}</button>
+            <div class="text-xs text-sec flex flex-wrap items-center gap-2 mt-0.5">
+              <span>${j.organization}</span>
+              <span>•</span>
+              <span class="text-cyan-400">${j.vacanciesCount.toLocaleString('en-IN')} Posts</span>
+              ${j.corrigenda.length ? `<span class="px-1.5 py-0.2 rounded bg-violet-500/20 text-violet-300 text-[10px]">Corrigendum</span>` : ""}
+            </div>
+          </div>
+          <span class="text-xs font-semibold ${j.daysLeft <= 7 ? 'text-rose-400' : 'text-sec'} shrink-0">${j.daysLeft}d left</span>
+        </div>
+      `).join("");
+
+      // 6. Latest Private
+      const priv = JOBS_DB.filter(j => j.sector === "Private").slice(0, 5);
+      document.getElementById("private-feed-list").innerHTML = priv.map(j => `
+        <div class="py-3 flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <button type="button" class="btn-open-detail text-left font-semibold text-sm hover:text-cyan-400 transition truncate block w-full" data-id="${j.id}">${j.title}</button>
+            <div class="text-xs text-sec flex flex-wrap items-center gap-2 mt-0.5">
+              <span>${j.organization}</span>
+              <span>•</span>
+              <span>${j.state}</span>
+              <span>•</span>
+              <span class="text-emerald-400">${j.salaryRange}</span>
+            </div>
+          </div>
+          <span class="text-xs text-sec shrink-0">${j.officialPortalDomain}</span>
+        </div>
+      `).join("");
+
+      // 7. State-wise Discovery
+      const states = ["Karnataka", "All India", "Maharashtra", "Delhi NCR", "Tamil Nadu", "Telangana", "Uttar Pradesh", "Gujarat", "International"];
+      document.getElementById("state-grid").innerHTML = states.map(st => {
+        const count = JOBS_DB.filter(j => st === "All India" ? j.state === "All India" : (j.state === st || j.state === "All India")).length;
+        return `
+          <button type="button" class="jump-filter glass glass-hover rounded-xl p-3.5 text-left flex items-center justify-between" data-filter-type="state" data-filter-val="${st}">
+            <div>
+              <div class="font-bold text-sm">${st}</div>
+              <div class="text-[11px] text-sec mt-0.5">${count} eligible drives</div>
+            </div>
+            <i data-lucide="chevron-right" class="w-4 h-4 text-cyan-400"></i>
+          </button>
+        `;
+      }).join("");
+
+      // 8. Qualification-wise
+      const quals = ["10th / 12th Pass", "Diploma / ITI", "Any Graduate", "B.Tech / B.E.", "Postgraduate / M.Tech", "PhD / Research"];
+      document.getElementById("qualification-grid").innerHTML = quals.map(q => {
+        const count = JOBS_DB.filter(j => j.qualification === q).length;
+        return `
+          <button type="button" class="jump-filter p-3 rounded-xl border border-sub hover:border-cyan-400/50 bg-blue-500/5 text-left transition" data-filter-type="qualification" data-filter-val="${q}">
+            <div class="font-semibold text-xs sm:text-sm">${q}</div>
+            <div class="text-[11px] text-cyan-400 mt-0.5">${count} verified ${count === 1 ? 'listing' : 'listings'}</div>
+          </button>
+        `;
+      }).join("");
+
+      // 9. Industry-wise
+      const industries = [...new Set(JOBS_DB.map(j => j.industry))];
+      document.getElementById("industry-grid").innerHTML = industries.map(ind => {
+        const count = JOBS_DB.filter(j => j.industry === ind).length;
+        return `
+          <button type="button" class="jump-filter px-3 py-2 rounded-xl border border-sub hover:border-violet-400/60 bg-violet-500/10 text-xs font-semibold transition flex items-center gap-2" data-filter-type="industry" data-filter-val="${ind}">
+            <span>${ind}</span>
+            <span class="px-1.5 py-0.5 rounded bg-violet-500/20 text-violet-300 text-[10px]">${count}</span>
+          </button>
+        `;
+      }).join("");
+
+      // 10. Closing Soon
+      const closing = [...JOBS_DB].sort((a, b) => a.daysLeft - b.daysLeft).slice(0, 5);
+      document.getElementById("closing-soon-list").innerHTML = closing.map(j => `
+        <div class="py-3 flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <button type="button" class="btn-open-detail text-left font-semibold text-sm hover:text-rose-400 transition truncate block w-full" data-id="${j.id}">${j.title}</button>
+            <div class="text-xs text-sec">${j.organization} • Closes ${j.closingDate}</div>
+          </div>
+          <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-rose-500/15 text-rose-400 border border-rose-500/30 shrink-0">${j.daysLeft}d left</span>
+        </div>
+      `).join("");
+
+      // 11. Recently Published
+      const recent = [...JOBS_DB].sort((a, b) => b.publishedDate.localeCompare(a.publishedDate)).slice(0, 5);
+      document.getElementById("recently-published-list").innerHTML = recent.map(j => `
+        <div class="py-3 flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <button type="button" class="btn-open-detail text-left font-semibold text-sm hover:text-emerald-400 transition truncate block w-full" data-id="${j.id}">${j.title}</button>
+            <div class="text-xs text-sec">${j.organization} • ${j.state}</div>
+          </div>
+          <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 shrink-0">${j.publishedDate}</span>
+        </div>
+      `).join("");
+
+      // Corrigendum Tracker Cards
+      const withCorr = JOBS_DB.filter(j => j.corrigenda.length > 0);
+      document.getElementById("corrigendum-list").innerHTML = withCorr.map(j => {
+        const c = j.corrigenda[0];
+        return `
+          <div class="p-4 rounded-xl bg-violet-500/10 border border-violet-500/25 flex flex-col justify-between gap-3">
+            <div>
+              <div class="flex items-center justify-between gap-2 text-xs mb-1.5">
+                <span class="font-bold text-violet-300">${c.version} • ${c.type}</span>
+                <span class="text-mut">${c.date}</span>
+              </div>
+              <h3 class="font-bold text-sm">${j.title}</h3>
+              <p class="text-xs text-sec mt-0.5">${j.organization}</p>
+              <div class="mt-2.5 grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px]">
+                <div class="p-2 rounded-lg bg-rose-500/10 border border-rose-500/25 text-rose-300">
+                  <div class="font-semibold uppercase text-[10px] opacity-80">Previous</div>
+                  <div>${c.previousValue}</div>
+                </div>
+                <div class="p-2 rounded-lg bg-emerald-500/10 border border-emerald-500/25 text-emerald-300">
+                  <div class="font-semibold uppercase text-[10px] opacity-80">Revised</div>
+                  <div>${c.revisedValue}</div>
+                </div>
+              </div>
+            </div>
+            <div class="flex items-center justify-between text-xs pt-2 border-t border-violet-500/20">
+              <span class="text-mut">Ref: ${c.sourceRef}</span>
+              <button type="button" class="btn-open-detail font-semibold text-cyan-400 hover:underline" data-id="${j.id}">View Full Diff →</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      // 12. Featured Recruitment Notifications
+      const featured = JOBS_DB.filter(j => j.featured && j.sector !== "Government").slice(0, 3);
+      document.getElementById("featured-grid").innerHTML = featured.map(j => createJobCardHTML(j, `<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-amber-500/15 text-amber-400 border border-amber-500/30">Featured</span>`)).join("");
+
+      // 14. Employment News
+      document.getElementById("emp-news-grid").innerHTML = EMPLOYMENT_NEWS_DIGEST.map(item => `
+        <div class="p-4 rounded-xl border border-sub bg-blue-500/5 flex flex-col justify-between gap-3">
+          <div>
+            <div class="text-[11px] font-semibold text-amber-400 mb-1">${item.issue}</div>
+            <h3 class="font-bold text-sm">${item.title}</h3>
+            <p class="text-xs text-sec mt-1.5 leading-relaxed">${item.summary}</p>
+          </div>
+          <div class="flex items-center justify-between pt-2 border-t border-sub text-xs">
+            <button type="button" class="btn-open-detail font-semibold text-cyan-400 hover:underline" data-id="${item.jobId}">Inspect Notice</button>
+            <a href="${item.portalUrl}" target="_blank" rel="noopener noreferrer" class="text-sec hover:text-cyan-400 inline-flex items-center gap-1">Official Site <i data-lucide="external-link" class="w-3 h-3"></i></a>
+          </div>
+        </div>
+      `).join("");
+
+      lucide.createIcons();
+    }
+
+    // =========================================================================
+    // 13. PERSONALIZED RECOMMENDATIONS ENGINE
+    // =========================================================================
+    function renderRecommendations() {
+      const prefState = document.getElementById("pref-state").value;
+      const prefQual = document.getElementById("pref-qual").value;
+      const prefSector = document.getElementById("pref-sector").value;
+
+      const scored = JOBS_DB.map(job => {
+        let score = 52;
+        if (job.state === prefState) score += 22;
+        else if (job.state === "All India") score += 14;
+        if (job.qualification === prefQual) score += 16;
+        if (job.sector === prefSector || (prefSector === "Research" && job.sector === "Internship")) score += 10;
+        return { job, score: Math.min(99, score) };
+      }).sort((a, b) => b.score - a.score).slice(0, 3);
+
+      document.getElementById("recommended-grid").innerHTML = scored.map(({ job, score }) =>
+        createJobCardHTML(job, `<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/40">${score}% AI Match</span>`)
+      ).join("");
+      lucide.createIcons();
+    }
+
+    // =========================================================================
+    // 15. SMART ALERT SIMULATOR & SAVED RULES
+    // =========================================================================
+    function getSelectedAlertSectors() {
+      return [...document.querySelectorAll('input[name="alert-sector"]:checked')].map(el => el.value);
+    }
+
+    function updateAlertPreview() {
+      const targetState = document.getElementById("alert-state").value;
+      const targetQual = document.getElementById("alert-qual").value;
+      const allowedSectors = getSelectedAlertSectors();
+
+      const matches = JOBS_DB.filter(job => {
+        if (!allowedSectors.includes(job.sector)) return false;
+        if (targetState === "All India") {
+          if (job.state !== "All India") return false;
+        } else if (job.state !== targetState && job.state !== "All India") {
+          return false;
+        }
+        if (targetQual !== "ALL" && job.qualification !== targetQual) return false;
+        return true;
+      });
+
+      const privateBlocked = !allowedSectors.includes("Private");
+      const banner = document.getElementById("alert-exclusion-banner");
+      banner.innerHTML = privateBlocked
+        ? `<strong>Strict Sector Isolation Active:</strong> 0 private-sector alerts will be sent. Only ${allowedSectors.join(", ") || "no"} verified notices for ${targetState}.`
+        : `<strong>Custom Multi-Sector Rule:</strong> Receiving verified notices for ${allowedSectors.join(", ")} in ${targetState}.`;
+
+      document.getElementById("alert-preview-count").textContent = `${matches.length} ${matches.length === 1 ? "match" : "matches"}`;
+      const listEl = document.getElementById("alert-preview-list");
+      if (matches.length === 0) {
+        listEl.innerHTML = `<div class="text-xs text-mut p-3 rounded-lg border border-sub">Select at least one sector or broaden your qualification to preview matching alerts.</div>`;
+      } else {
+        listEl.innerHTML = matches.map(j => `
+          <div class="p-2.5 rounded-xl border border-sub bg-blue-500/5 flex items-center justify-between gap-2 text-xs">
+            <div class="min-w-0">
+              <div class="font-semibold truncate">${j.title}</div>
+              <div class="text-[11px] text-sec">${j.sector} • ${j.state} • ${j.officialPortalDomain}</div>
+            </div>
+            <button type="button" class="btn-open-detail text-cyan-400 font-semibold shrink-0" data-id="${j.id}">View</button>
+          </div>
+        `).join("");
+      }
+    }
+
+    function renderSavedRules() {
+      const wrap = document.getElementById("saved-rules-list");
+      document.getElementById("saved-rules-count").textContent = state.alertRules.length;
+      if (state.alertRules.length === 0) {
+        wrap.innerHTML = `<p class="text-mut">No saved rules yet. Configure and save a rule on the left.</p>`;
+        return;
+      }
+      wrap.innerHTML = state.alertRules.map((r, idx) => `
+        <div class="p-2.5 rounded-xl border border-sub flex items-center justify-between gap-2">
+          <div class="min-w-0">
+            <div class="font-semibold text-xs truncate">${r.state} • ${r.sectors.join(", ")}</div>
+            <div class="text-[11px] text-mut">${r.qual} • ${r.cadence}</div>
+          </div>
+          <button type="button" class="btn-delete-rule text-rose-400 hover:underline text-[11px] font-semibold shrink-0" data-idx="${idx}">Remove</button>
+        </div>
+      `).join("");
+    }
+
+    // =========================================================================
+    // CHART.JS LIVE ANALYTICS
+    // =========================================================================
+    function renderAnalyticsChart() {
+      const ctx = document.getElementById("analytics-chart");
+      if (!ctx) return;
+
+      if (state.chartInstance) state.chartInstance.destroy();
+
+      const counts = {};
+      JOBS_DB.forEach(j => {
+        const key = state.chartMode === "sector" ? j.sector : j.state;
+        counts[key] = (counts[key] || 0) + 1;
+      });
+
+      const labels = Object.keys(counts);
+      const values = Object.values(counts);
+      const isDark = state.theme === "dark";
+      const textColor = isDark ? "#cbd5e1" : "#334155";
+      const gridColor = isDark ? "rgba(148,163,184,0.12)" : "rgba(15,23,42,0.08)";
+
+      state.chartInstance = new Chart(ctx, {
+        type: state.chartMode === "sector" ? "doughnut" : "bar",
+        data: {
+          labels,
+          datasets: [{
+            label: "Verified Drives",
+            data: values,
+            backgroundColor: ["#3b82f6", "#06b6d4", "#8b5cf6", "#10b981", "#f59e0b", "#ec4899", "#6366f1", "#14b8a6", "#f43f5e"],
+            borderWidth: 0,
+            borderRadius: state.chartMode === "state" ? 6 : 0
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          onClick: (_, elements) => {
+            if (!elements.length) return;
+            const clickedLabel = labels[elements[0].index];
+            if (state.chartMode === "sector") {
+              state.sector = clickedLabel;
+              document.getElementById("filter-sector").value = clickedLabel;
+            } else {
+              state.stateFilter = clickedLabel;
+              document.getElementById("filter-state").value = clickedLabel;
+            }
+            renderExplorer();
+            document.getElementById("results-section").scrollIntoView({ behavior: "smooth" });
+          },
+          plugins: {
+            legend: {
+              display: state.chartMode === "sector",
+              position: "bottom",
+              labels: { color: textColor, boxWidth: 10, font: { size: 11 } }
+            }
+          },
+          scales: state.chartMode === "state" ? {
+            x: { ticks: { color: textColor, font: { size: 10 } }, grid: { display: false } },
+            y: { beginAtZero: true, ticks: { stepSize: 1, color: textColor }, grid: { color: gridColor } }
+          } : {}
+        }
+      });
+    }
+
+    // =========================================================================
+    // MODALS, DRAWERS & BOOKMARKS
+    // =========================================================================
+    function openVacancyModal(jobId) {
+      const job = JOBS_DB.find(j => j.id === jobId);
+      if (!job) return;
+      const isSaved = state.savedIds.includes(job.id);
+
+      const corrHTML = job.corrigenda.length > 0
+        ? job.corrigenda.map(c => `
+            <div class="p-3.5 rounded-xl bg-violet-500/10 border border-violet-500/30 space-y-2">
+              <div class="flex items-center justify-between text-xs">
+                <span class="font-bold text-violet-300">${c.version} — ${c.type}</span>
+                <span class="text-mut">${c.date} • Ref: ${c.sourceRef}</span>
+              </div>
+              <p class="text-xs text-sec">${c.summary}</p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                <div class="p-2 rounded-lg bg-rose-500/10 border border-rose-500/25 text-rose-300"><strong>Before:</strong> ${c.previousValue}</div>
+                <div class="p-2 rounded-lg bg-emerald-500/10 border border-emerald-500/25 text-emerald-300"><strong>After:</strong> ${c.revisedValue}</div>
+              </div>
+            </div>
+          `).join("")
+        : `<div class="p-3 rounded-xl bg-emerald-500/10 border border-emerald-500/25 text-xs text-emerald-400">No corrigenda issued. All dates and eligibility conditions match the original verified notice.</div>`;
+
+      document.getElementById("vacancy-modal-body").innerHTML = `
+        <div class="space-y-4">
+          <div class="flex flex-wrap items-center gap-2 pr-8">
+            <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold border ${sectorBadgeClass(job.sector)}">${job.sector} • ${job.subSector}</span>
+            <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">Official-Source Verified</span>
+          </div>
+
+          <div>
+            <h3 class="text-lg sm:text-xl font-extrabold leading-snug">${job.title}</h3>
+            <p class="text-sm text-sec mt-1">${job.organization}</p>
+          </div>
+
+          <p class="text-xs sm:text-sm text-sec leading-relaxed">${job.summary}</p>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs">
+            <div class="p-2.5 rounded-xl border border-sub"><div class="text-mut">Location</div><div class="font-bold mt-0.5">${job.state}</div></div>
+            <div class="p-2.5 rounded-xl border border-sub"><div class="text-mut">Qualification</div><div class="font-bold mt-0.5">${job.qualification}</div></div>
+            <div class="p-2.5 rounded-xl border border-sub"><div class="text-mut">Vacancies</div><div class="font-bold mt-0.5">${job.vacanciesCount.toLocaleString('en-IN')}</div></div>
+            <div class="p-2.5 rounded-xl border border-sub"><div class="text-mut">Closing Date</div><div class="font-bold mt-0.5 text-rose-400">${job.closingDate} (${job.daysLeft}d)</div></div>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-blue-500/10 border border-blue-500/25 text-xs space-y-1">
+            <div class="font-bold text-blue-400 flex items-center gap-1.5"><i data-lucide="shield-check" class="w-4 h-4"></i> Official Source Verification Record</div>
+            <div><strong>Portal:</strong> ${job.officialPortalName} (<span class="text-cyan-400">${job.officialPortalDomain}</span>)</div>
+            <div><strong>Notification Ref:</strong> ${job.notificationRef} • <strong>Pay / Stipend:</strong> ${job.salaryRange}</div>
+            <div><strong>Last Verified:</strong> ${job.lastVerified}</div>
+          </div>
+
+          <div class="space-y-2">
+            <h4 class="font-bold text-sm flex items-center gap-1.5"><i data-lucide="git-compare" class="w-4 h-4 text-violet-400"></i> Corrigendum History</h4>
+            ${corrHTML}
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2.5 pt-2">
+            <a href="${job.applyUrl}" target="_blank" rel="noopener noreferrer" class="btn-primary px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5">
+              <span>Apply on Official Portal</span>
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </a>
+            <a href="${job.notificationUrl}" target="_blank" rel="noopener noreferrer" class="glass px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold hover:border-cyan-400/50 inline-flex items-center gap-1.5">
+              <i data-lucide="file-text" class="w-4 h-4 text-cyan-400"></i>
+              <span>Original Notification</span>
+            </a>
+            <button type="button" class="btn-toggle-save glass px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold" data-id="${job.id}">
+              ${isSaved ? "Saved ✓" : "Save Opportunity"}
+            </button>
+          </div>
+        </div>
+      `;
+
+      document.getElementById("vacancy-modal").classList.remove("hidden");
+      lucide.createIcons();
+    }
+
+    function updateSavedUI() {
+      document.getElementById("saved-count-badge").textContent = state.savedIds.length;
+      const drawerList = document.getElementById("saved-drawer-list");
+      if (state.savedIds.length === 0) {
+        drawerList.innerHTML = `<div class="text-center py-12 text-xs text-sec">No bookmarked vacancies yet.<br/>Click the bookmark icon on any card to save it here.</div>`;
+        return;
+      }
+      const savedJobs = JOBS_DB.filter(j => state.savedIds.includes(j.id));
+      drawerList.innerHTML = savedJobs.map(j => `
+        <div class="p-3.5 rounded-xl border border-sub space-y-1.5">
+          <div class="flex items-start justify-between gap-2">
+            <button type="button" class="btn-open-detail text-left font-bold text-xs sm:text-sm hover:text-cyan-400" data-id="${j.id}">${j.title}</button>
+            <button type="button" class="btn-toggle-save text-rose-400 text-xs shrink-0" data-id="${j.id}">Remove</button>
+          </div>
+          <div class="text-xs text-sec">${j.organization} • ${j.state}</div>
+          <div class="text-[11px] text-cyan-400">Closes ${j.closingDate} (${j.daysLeft}d left)</div>
+        </div>
+      `).join("");
+    }
+
+    function toggleSaveJob(jobId) {
+      if (state.savedIds.includes(jobId)) {
+        state.savedIds = state.savedIds.filter(id => id !== jobId);
+        showToast("Removed from Saved Opportunities.");
+      } else {
+        state.savedIds.push(jobId);
+        showToast("Saved to your Opportunity Bookmarks.");
+      }
+      safeSaveStorage("bcai_saved", state.savedIds);
+      updateSavedUI();
+      renderExplorer();
+      renderRecommendations();
+    }
+
+    // =========================================================================
+    // THEME & COUNTERS
+    // =========================================================================
+    function applyTheme(theme) {
+      state.theme = theme;
+      document.documentElement.setAttribute("data-theme", theme);
+      safeSaveStorage("bcai_theme", theme);
+      document.getElementById("icon-sun").classList.toggle("hidden", theme === "dark");
+      document.getElementById("icon-moon").classList.toggle("hidden", theme === "light");
+      renderAnalyticsChart();
+    }
+
+    function animateCounters() {
+      document.querySelectorAll(".counter").forEach(el => {
+        const target = parseInt(el.dataset.target, 10) || 0;
+        const duration = 900;
+        const start = performance.now();
+        function tick(now) {
+          const progress = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = Math.floor(eased * target).toLocaleString("en-IN");
+          if (progress < 1) requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+      });
+    }
+
+    function updateProfileUI() {
+      const lbl = document.getElementById("nav-profile-label");
+      const signOutBtn = document.getElementById("btn-signout-profile");
+      if (state.profile && state.profile.name) {
+        lbl.textContent = state.profile.name.split(" ")[0];
+        signOutBtn.classList.remove("hidden");
+        document.getElementById("pref-state").value = state.profile.state || "Karnataka";
+        renderRecommendations();
+      } else {
+        lbl.textContent = "Sign In";
+        signOutBtn.classList.add("hidden");
+      }
+    }
+
+    // =========================================================================
+    // INITIALIZATION & EVENT LISTENERS
+    // =========================================================================
+    document.addEventListener("DOMContentLoaded", () => {
+      state.savedIds = safeLoadStorage("bcai_saved", []);
+      state.alertRules = safeLoadStorage("bcai_rules", []);
+      state.profile = safeLoadStorage("bcai_profile", null);
+      const savedTheme = safeLoadStorage("bcai_theme", "dark");
+
+      applyTheme(savedTheme);
+      renderHomepageSections();
+      renderExplorer();
+      renderRecommendations();
+      updateAlertPreview();
+      renderSavedRules();
+      updateSavedUI();
+      updateProfileUI();
+      animateCounters();
+      lucide.createIcons();
+
+      // Theme toggle
+      document.getElementById("btn-theme-toggle").addEventListener("click", () => {
+        applyTheme(state.theme === "dark" ? "light" : "dark");
+      });
+
+      // Mobile menu
+      document.getElementById("btn-mobile-menu").addEventListener("click", () => {
+        document.getElementById("mobile-menu").classList.toggle("hidden");
+      });
+      document.querySelectorAll(".mobile-nav-link").forEach(a => {
+        a.addEventListener("click", () => document.getElementById("mobile-menu").classList.add("hidden"));
+      });
+
+      // Search & Filters
+      const searchInput = document.getElementById("ai-search-input");
+      const clearBtn = document.getElementById("btn-clear-search");
+
+      function triggerSearch(scroll = false) {
+        state.query = searchInput.value;
+        clearBtn.classList.toggle("hidden", !state.query.trim());
+        renderExplorer();
+        if (scroll) document.getElementById("results-section").scrollIntoView({ behavior: "smooth" });
+      }
+
+      searchInput.addEventListener("input", () => triggerSearch(false));
+      searchInput.addEventListener("keydown", e => { if (e.key === "Enter") triggerSearch(true); });
+      document.getElementById("btn-ai-search").addEventListener("click", () => triggerSearch(true));
+      clearBtn.addEventListener("click", () => { searchInput.value = ""; triggerSearch(false); });
+
+      document.querySelectorAll(".quick-query").forEach(btn => {
+        btn.addEventListener("click", () => {
+          searchInput.value = btn.dataset.query;
+          triggerSearch(true);
+        });
+      });
+
+      document.getElementById("filter-sector").addEventListener("change", e => { state.sector = e.target.value; renderExplorer(); });
+      document.getElementById("filter-state").addEventListener("change", e => { state.stateFilter = e.target.value; renderExplorer(); });
+      document.getElementById("filter-qualification").addEventListener("change", e => { state.qualification = e.target.value; renderExplorer(); });
+      document.getElementById("filter-sort").addEventListener("change", e => { state.sortBy = e.target.value; renderExplorer(); });
+      document.getElementById("toggle-corrigendum-only").addEventListener("change", e => { state.corrigendumOnly = e.target.checked; renderExplorer(); });
+
+      function resetAllFilters() {
+        state.query = "";
+        state.sector = "ALL";
+        state.stateFilter = "ALL";
+        state.qualification = "ALL";
+        state.industry = "ALL";
+        state.sortBy = "relevance";
+        state.corrigendumOnly = false;
+        searchInput.value = "";
+        clearBtn.classList.add("hidden");
+        document.getElementById("filter-sector").value = "ALL";
+        document.getElementById("filter-state").value = "ALL";
+        document.getElementById("filter-qualification").value = "ALL";
+        document.getElementById("filter-sort").value = "relevance";
+        document.getElementById("toggle-corrigendum-only").checked = false;
+        renderExplorer();
+      }
+
+      document.getElementById("btn-reset-all-filters").addEventListener("click", resetAllFilters);
+      document.getElementById("btn-empty-reset").addEventListener("click", resetAllFilters);
+
+      document.getElementById("btn-filter-corrigenda").addEventListener("click", () => {
+        resetAllFilters();
+        state.corrigendumOnly = true;
+        document.getElementById("toggle-corrigendum-only").checked = true;
+        renderExplorer();
+        document.getElementById("results-section").scrollIntoView({ behavior: "smooth" });
+      });
+
+      // Delegated clicks for cards, save buttons, jump filters, and rule deletes
+      document.body.addEventListener("click", e => {
+        const saveBtn = e.target.closest(".btn-toggle-save");
+        if (saveBtn) {
+          e.stopPropagation();
+          toggleSaveJob(saveBtn.dataset.id);
+          if (!document.getElementById("vacancy-modal").classList.contains("hidden")) {
+            openVacancyModal(saveBtn.dataset.id);
+          }
+          return;
+        }
+
+        const detailBtn = e.target.closest(".btn-open-detail");
+        if (detailBtn) {
+          openVacancyModal(detailBtn.dataset.id);
+          return;
+        }
+
+        const jumpBtn = e.target.closest(".jump-filter");
+        if (jumpBtn) {
+          resetAllFilters();
+          const type = jumpBtn.dataset.filterType;
+          const val = jumpBtn.dataset.filterVal;
+          if (type === "sector") { state.sector = val; document.getElementById("filter-sector").value = val; }
+          if (type === "state") { state.stateFilter = val; document.getElementById("filter-state").value = val; }
+          if (type === "qualification") { state.qualification = val; document.getElementById("filter-qualification").value = val; }
+          if (type === "industry") { state.industry = val; }
+          renderExplorer();
+          document.getElementById("results-section").scrollIntoView({ behavior: "smooth" });
+          return;
+        }
+
+        const delRuleBtn = e.target.closest(".btn-delete-rule");
+        if (delRuleBtn) {
+          const idx = parseInt(delRuleBtn.dataset.idx, 10);
+          state.alertRules.splice(idx, 1);
+          safeSaveStorage("bcai_rules", state.alertRules);
+          renderSavedRules();
+          showToast("Alert rule removed.");
+        }
+      });
+
+      // Chart mode toggle
+      document.getElementById("chart-mode-sector").addEventListener("click", () => {
+        state.chartMode = "sector";
+        document.getElementById("chart-mode-sector").className = "px-2.5 py-1 bg-blue-600 text-white font-semibold";
+        document.getElementById("chart-mode-state").className = "px-2.5 py-1 text-sec hover:text-cyan-400";
+        renderAnalyticsChart();
+      });
+      document.getElementById("chart-mode-state").addEventListener("click", () => {
+        state.chartMode = "state";
+        document.getElementById("chart-mode-state").className = "px-2.5 py-1 bg-blue-600 text-white font-semibold";
+        document.getElementById("chart-mode-sector").className = "px-2.5 py-1 text-sec hover:text-cyan-400";
+        renderAnalyticsChart();
+      });
+
+      // Personalized Recommendations selectors
+      ["pref-state", "pref-qual", "pref-sector"].forEach(id => {
+        document.getElementById(id).addEventListener("change", renderRecommendations);
+      });
+
+      // Smart Alerts live preview & submit
+      document.getElementById("alert-state").addEventListener("change", updateAlertPreview);
+      document.getElementById("alert-qual").addEventListener("change", updateAlertPreview);
+      document.querySelectorAll('input[name="alert-sector"]').forEach(cb => cb.addEventListener("change", updateAlertPreview));
+
+      document.getElementById("smart-alert-form").addEventListener("submit", e => {
+        e.preventDefault();
+        const sectors = getSelectedAlertSectors();
+        if (sectors.length === 0) {
+          showToast("Select at least one sector for your Smart Alert.");
+          return;
+        }
+        const rule = {
+          state: document.getElementById("alert-state").value,
+          qual: document.getElementById("alert-qual").value,
+          sectors,
+          cadence: document.getElementById("alert-cadence").value,
+          corrigenda: document.getElementById("alert-corrigendum-priority").checked
+        };
+        state.alertRules.unshift(rule);
+        safeSaveStorage("bcai_rules", state.alertRules);
+        renderSavedRules();
+        showToast(`Smart Alert saved for ${rule.state} (${rule.sectors.join(", ")}).`);
+      });
+
+      // Career Resource Tabs
+      document.querySelectorAll(".res-tab").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const target = btn.dataset.tab;
+          document.querySelectorAll(".res-tab").forEach(b => {
+            b.className = b === btn
+              ? "res-tab px-3 py-1.5 rounded-lg font-semibold btn-primary"
+              : "res-tab px-3 py-1.5 rounded-lg font-semibold glass text-sec";
+          });
+          ["portals", "checklist", "roadmap"].forEach(p => {
+            document.getElementById(`res-panel-${p}`).classList.toggle("hidden", p !== target);
+          });
+        });
+      });
+
+      // Modals & Drawers close/open
+      document.getElementById("btn-close-vacancy-modal").addEventListener("click", () => document.getElementById("vacancy-modal").classList.add("hidden"));
+      document.getElementById("vacancy-modal").addEventListener("click", e => { if (e.target.id === "vacancy-modal") e.target.classList.add("hidden"); });
+
+      document.getElementById("btn-saved-drawer").addEventListener("click", () => document.getElementById("saved-drawer").classList.remove("hidden"));
+      document.getElementById("btn-close-saved-drawer").addEventListener("click", () => document.getElementById("saved-drawer").classList.add("hidden"));
+      document.getElementById("saved-drawer").addEventListener("click", e => { if (e.target.id === "saved-drawer") e.target.classList.add("hidden"); });
+
+      document.getElementById("btn-profile-modal").addEventListener("click", () => {
+        if (state.profile) {
+          document.getElementById("profile-name-input").value = state.profile.name || "";
+          document.getElementById("profile-state-input").value = state.profile.state || "Karnataka";
+        }
+        document.getElementById("profile-modal").classList.remove("hidden");
+      });
+      document.getElementById("btn-close-profile-modal").addEventListener("click", () => document.getElementById("profile-modal").classList.add("hidden"));
+      document.getElementById("profile-modal").addEventListener("click", e => { if (e.target.id === "profile-modal") e.target.classList.add("hidden"); });
+
+      document.getElementById("profile-form").addEventListener("submit", e => {
+        e.preventDefault();
+        state.profile = {
+          name: document.getElementById("profile-name-input").value.trim(),
+          state: document.getElementById("profile-state-input").value
+        };
+        safeSaveStorage("bcai_profile", state.profile);
+        updateProfileUI();
+        document.getElementById("profile-modal").classList.add("hidden");
+        showToast(`Welcome, ${state.profile.name}! Preferences synced locally.`);
+      });
+
+      document.getElementById("btn-signout-profile").addEventListener("click", () => {
+        state.profile = null;
+        safeSaveStorage("bcai_profile", null);
+        updateProfileUI();
+        document.getElementById("profile-modal").classList.add("hidden");
+        showToast("Signed out. Public access remains fully available.");
+      });
+    });
+  </script>
+  <script src="./config.js"></script>
+  <script>
+    window.__loadLiveBackend = async function () {
+      const base = (window.BHARAT_API_URL || "").trim().replace(/\/$/, "");
+      if (!base) return;
+      try {
+        const res = await fetch(base + "/api/v1/vacancies?limit=50");
+        if (!res.ok) return;
+        const payload = await res.json();
+        if (Array.isArray(payload.items) && payload.items.length > 0 && typeof JOBS_DB !== "undefined") {
+          JOBS_DB.length = 0;
+          payload.items.forEach(item => JOBS_DB.push({
+            id: item.slug || item.id, title: item.title, organization: item.organization,
+            sector: item.sector, subSector: item.sub_sector, state: item.state,
+            qualification: item.qualification, industry: item.industry,
+            vacanciesCount: item.vacancies_count, salaryRange: item.salary_range,
+            publishedDate: item.published_date, closingDate: item.closing_date,
+            daysLeft: item.days_left, trending: item.trending, featured: item.featured,
+            officialPortalName: item.official_portal_name, officialPortalDomain: item.official_portal_domain,
+            notificationRef: item.notification_ref, notificationUrl: item.notification_url,
+            applyUrl: item.apply_url, lastVerified: item.last_verified_at,
+            summary: item.summary, tags: item.tags || [],
+            corrigenda: (item.corrigenda || []).map(c => ({
+              version: c.version_label, date: c.issued_date, type: c.change_type,
+              previousValue: c.previous_value, revisedValue: c.revised_value,
+              summary: c.summary, sourceRef: c.source_ref
+            }))
+          }));
+          if (typeof renderHomepageSections === "function") renderHomepageSections();
+          if (typeof renderExplorer === "function") renderExplorer();
+          if (typeof renderRecommendations === "function") renderRecommendations();
+          if (typeof updateAlertPreview === "function") updateAlertPreview();
+          if (typeof renderAnalyticsChart === "function") renderAnalyticsChart();
+        }
+      } catch (e) {}
+    };
+    window.addEventListener("load", () => { if (window.__loadLiveBackend) window.__loadLiveBackend(); });
+  </script>
+</body>
+</html>
