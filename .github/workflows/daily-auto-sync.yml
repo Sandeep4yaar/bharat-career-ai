@@ -1,0 +1,23 @@
+name: Bharat Career AI — Auto-Run Daily Portal Sync
+
+on:
+  schedule:
+    # Runs automatically every 6 hours (00:00, 06:00, 12:00, 18:00 UTC)
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+jobs:
+  sync-portals:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install httpx
+      - name: Run Official Portal Verification & Corrigendum Sync
+        env:
+          BHARAT_API_URL: ${{ secrets.BHARAT_API_URL }}
+          INGESTION_API_KEY: ${{ secrets.INGESTION_API_KEY }}
+        run: python3 automation/daily_sync.py

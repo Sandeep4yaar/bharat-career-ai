@@ -1,0 +1,34 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: bharat_ai
+      POSTGRES_PASSWORD: change_me_strong_password
+      POSTGRES_DB: bharat_career_ai
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bharat_ai -d bharat_career_ai"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      APP_ENV: production
+      DATABASE_URL: postgresql://bharat_ai:change_me_strong_password@db:5432/bharat_career_ai
+      INGESTION_API_KEY: change_me_ingestion_key_32chars
+    ports:
+      - "8000:8000"
+
+volumes:
+  pgdata:

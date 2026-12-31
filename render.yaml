@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: bharat-career-ai-api
+    runtime: docker
+    rootDir: backend
+    plan: free
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: bharat-career-ai-db
+          property: connectionString
+      - key: INGESTION_API_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: "*"
+
+databases:
+  - name: bharat-career-ai-db
+    plan: free
+    databaseName: bharat_career_ai
+    user: bharat_ai

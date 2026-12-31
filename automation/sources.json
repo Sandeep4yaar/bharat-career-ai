@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "upsc-official",
+    "portal_name": "UPSC Official Portal",
+    "domain": "upsc.gov.in",
+    "feed_url": "https://upsc.gov.in/whats-new",
+    "sector": "Government",
+    "sub_sector": "Central Govt",
+    "state": "All India"
+  },
+  {
+    "slug": "ssc-official",
+    "portal_name": "SSC Official Portal",
+    "domain": "ssc.gov.in",
+    "feed_url": "https://ssc.gov.in",
+    "sector": "Government",
+    "sub_sector": "Central Govt",
+    "state": "All India"
+  },
+  {
+    "slug": "kpsc-karnataka",
+    "portal_name": "KPSC Karnataka",
+    "domain": "kpsc.kar.nic.in",
+    "feed_url": "https://kpsc.kar.nic.in",
+    "sector": "Government",
+    "sub_sector": "State Govt",
+    "state": "Karnataka"
+  },
+  {
+    "slug": "isro-careers",
+    "portal_name": "ISRO Careers",
+    "domain": "isro.gov.in",
+    "feed_url": "https://www.isro.gov.in/Careers.html",
+    "sector": "Internship",
+    "sub_sector": "Space Agency",
+    "state": "Karnataka"
+  },
+  {
+    "slug": "ibps-official",
+    "portal_name": "IBPS Banking Portal",
+    "domain": "ibps.in",
+    "feed_url": "https://www.ibps.in",
+    "sector": "Government",
+    "sub_sector": "Banking",
+    "state": "All India"
+  }
+]
