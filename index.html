@@ -216,6 +216,7 @@
       <nav class="hidden lg:flex items-center gap-0.5 text-xs xl:text-sm font-medium">
         <a href="#search-hub" class="px-2.5 py-1.5 rounded-lg text-sec hover:text-cyan-400 transition whitespace-nowrap">Discover</a>
         <a href="#sector-feeds" class="px-2.5 py-1.5 rounded-lg text-sec hover:text-cyan-400 transition whitespace-nowrap">Sectors</a>
+        <a href="#eligibility-checker" class="px-2.5 py-1.5 rounded-lg text-cyan-400 font-semibold hover:text-cyan-300 transition whitespace-nowrap">Eligibility</a>
         <a href="#discovery-grids" class="px-2.5 py-1.5 rounded-lg text-sec hover:text-cyan-400 transition whitespace-nowrap">Explore</a>
         <a href="#corrigendum-hub" class="px-2.5 py-1.5 rounded-lg text-sec hover:text-cyan-400 transition whitespace-nowrap">Corrigenda</a>
         <a href="#employment-news" class="px-2.5 py-1.5 rounded-lg text-sec hover:text-cyan-400 transition whitespace-nowrap">Emp. News</a>
@@ -255,6 +256,7 @@
     <div id="mobile-menu" class="hidden lg:hidden border-t border-sub px-4 py-3 space-y-1.5">
       <a href="#search-hub" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm text-sec hover:bg-blue-500/10">AI Job Search &amp; Explorer</a>
       <a href="#sector-feeds" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm text-sec hover:bg-blue-500/10">Govt &amp; Private Vacancies</a>
+      <a href="#eligibility-checker" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm text-cyan-400 font-semibold hover:bg-blue-500/10">Qualification Eligibility Checker</a>
       <a href="#discovery-grids" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm text-sec hover:bg-blue-500/10">State, Qualification &amp; Industry</a>
       <a href="#corrigendum-hub" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm text-sec hover:bg-blue-500/10">Corrigendum Tracker &amp; Featured</a>
       <a href="#personalized-hub" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm text-sec hover:bg-blue-500/10">Personalized Recommendations</a>
@@ -313,6 +315,7 @@
             <!-- Quick AI Prompt Suggestions -->
             <div class="mt-3 flex flex-wrap items-center gap-2 text-xs">
               <span class="text-slate-400 font-medium">Try AI intents:</span>
+              <button type="button" class="quick-query px-2.5 py-1 rounded-full bg-white/10 hover:bg-cyan-500/25 text-cyan-200 border border-white/10 transition" data-query="Haryana teaching">Haryana TGT (New)</button>
               <button type="button" class="quick-query px-2.5 py-1 rounded-full bg-white/10 hover:bg-cyan-500/25 text-cyan-200 border border-white/10 transition" data-query="Karnataka govt">Karnataka Govt</button>
               <button type="button" class="quick-query px-2.5 py-1 rounded-full bg-white/10 hover:bg-cyan-500/25 text-cyan-200 border border-white/10 transition" data-query="PSU GATE engineering">PSU GATE Engineering</button>
               <button type="button" class="quick-query px-2.5 py-1 rounded-full bg-white/10 hover:bg-cyan-500/25 text-cyan-200 border border-white/10 transition" data-query="ISRO research internship">ISRO / Research</button>
@@ -336,6 +339,7 @@
               <select id="filter-state" class="px-3 py-2 rounded-lg bg-slate-900/90 border border-slate-700 text-slate-200 text-xs focus:outline-none focus:border-cyan-400">
                 <option value="ALL">All States &amp; UTs</option>
                 <option value="All India">All India</option>
+                <option value="Haryana">Haryana</option>
                 <option value="Karnataka">Karnataka</option>
                 <option value="Maharashtra">Maharashtra</option>
                 <option value="Delhi NCR">Delhi NCR</option>
@@ -408,6 +412,89 @@
     </section>
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-14">
+
+
+      <!-- INTERACTIVE QUALIFICATION ELIGIBILITY & CAREER PATHWAY CHECKER -->
+      <section id="eligibility-checker" class="glass rounded-2xl p-5 sm:p-6 border border-cyan-500/35 space-y-5">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+          <div>
+            <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-cyan-400">
+              <i data-lucide="graduation-cap" class="w-4 h-4"></i> Smart Eligibility Engine • Hierarchical Indian Norms
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold tracking-tight mt-0.5">Check Career Options You Are Eligible For</h2>
+            <p class="text-xs sm:text-sm text-sec mt-0.5">Enter your educational qualification to instantly unlock all eligible vacancies (including higher-degree eligibility for graduate &amp; 12th-level drives) plus recommended Indian career tracks.</p>
+          </div>
+          <button id="btn-apply-eligible-explorer" type="button" class="btn-primary px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center justify-center gap-1.5 shrink-0">
+            <i data-lucide="filter" class="w-4 h-4"></i>
+            <span>Filter Full Explorer to My Eligible Jobs</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <div>
+            <label for="elig-qual" class="block text-xs font-semibold mb-1.5">Highest Educational Qualification</label>
+            <select id="elig-qual" class="input-field w-full px-3 py-2.5 rounded-xl text-sm">
+              <option value="10th / 12th Pass">10th / 12th Pass</option>
+              <option value="Diploma / ITI">Diploma / ITI</option>
+              <option value="Any Graduate">Graduate (B.A. / B.Sc. / B.Com / BBA / BCA)</option>
+              <option value="B.Tech / B.E." selected>Engineering Graduate (B.Tech / B.E.)</option>
+              <option value="Postgraduate / M.Tech">Postgraduate (M.Tech / M.Sc. / MBA / M.A.)</option>
+              <option value="PhD / Research">PhD / Doctorate / Research</option>
+            </select>
+          </div>
+          <div>
+            <label for="elig-stream" class="block text-xs font-semibold mb-1.5">Stream / Specialization</label>
+            <select id="elig-stream" class="input-field w-full px-3 py-2.5 rounded-xl text-sm">
+              <option value="ALL">Any / General Stream</option>
+              <option value="Engineering & Core">Engineering (Civil / Mech / ECE / Core)</option>
+              <option value="IT & AI">Computer Science / IT / AI</option>
+              <option value="Banking & Finance">Commerce / Finance / Banking</option>
+              <option value="Space & Defence">Aerospace / Physics / Defence</option>
+              <option value="Research & Academia">Research / Sciences / Academia</option>
+            </select>
+          </div>
+          <div>
+            <label for="elig-state" class="block text-xs font-semibold mb-1.5">Your Home State</label>
+            <select id="elig-state" class="input-field w-full px-3 py-2.5 rounded-xl text-sm">
+              <option value="ALL">All States &amp; UTs</option>
+              <option value="Haryana">Haryana (+ All India)</option>
+              <option value="Karnataka" selected>Karnataka (+ All India)</option>
+              <option value="Maharashtra">Maharashtra (+ All India)</option>
+              <option value="Delhi NCR">Delhi NCR (+ All India)</option>
+              <option value="Tamil Nadu">Tamil Nadu (+ All India)</option>
+              <option value="Telangana">Telangana (+ All India)</option>
+              <option value="Uttar Pradesh">Uttar Pradesh (+ All India)</option>
+              <option value="Gujarat">Gujarat (+ All India)</option>
+            </select>
+          </div>
+          <div>
+            <label for="elig-age" class="block text-xs font-semibold mb-1.5">Your Age (Optional)</label>
+            <input id="elig-age" type="number" min="16" max="60" value="24" placeholder="e.g. 24" class="input-field w-full px-3 py-2.5 rounded-xl text-sm" />
+          </div>
+        </div>
+
+        <!-- Eligible Career Pathways Summary -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+          <div class="lg:col-span-5 p-4 rounded-xl bg-blue-500/10 border border-blue-500/25 space-y-2.5">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-sm text-cyan-400 flex items-center gap-1.5">
+                <i data-lucide="compass" class="w-4 h-4"></i> Recommended Career Pathways
+              </h3>
+              <span id="elig-count-badge" class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-400">0 eligible drives</span>
+            </div>
+            <p id="elig-rule-note" class="text-xs text-sec"></p>
+            <div id="elig-pathways-list" class="space-y-2 text-xs"></div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-2.5">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-sm">Top Active Verified Openings You Qualify For</h3>
+              <span class="text-[11px] text-sec">Ranked by degree &amp; stream fit</span>
+            </div>
+            <div id="elig-jobs-preview" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+          </div>
+        </div>
+      </section>
 
       <!-- LIVE VERIFIED OPPORTUNITIES EXPLORER (Responds to AI Search + All Discovery Filters) -->
       <section id="results-section" class="space-y-4">
@@ -630,6 +717,7 @@
 
           <div class="flex flex-wrap gap-2">
             <select id="pref-state" class="input-field px-3 py-2 rounded-xl text-xs font-medium">
+              <option value="Haryana">My State: Haryana</option>
               <option value="Karnataka">My State: Karnataka</option>
               <option value="All India">My State: All India</option>
               <option value="Maharashtra">My State: Maharashtra</option>
@@ -703,6 +791,7 @@
                 <div>
                   <label class="block text-xs font-semibold mb-1.5">Target State / Region</label>
                   <select id="alert-state" class="input-field w-full px-3 py-2.5 rounded-xl text-sm">
+                    <option value="Haryana">Haryana (incl. All India)</option>
                     <option value="Karnataka">Karnataka (incl. All India)</option>
                     <option value="All India">All India Only</option>
                     <option value="Maharashtra">Maharashtra (incl. All India)</option>
@@ -984,7 +1073,8 @@
         <div>
           <label class="block text-xs font-semibold mb-1">Primary State</label>
           <select id="profile-state-input" class="input-field w-full px-3 py-2 rounded-xl text-sm">
-            <option value="Karnataka">Karnataka</option>
+            <option value="Haryana">Haryana</option>
+                <option value="Karnataka">Karnataka</option>
             <option value="All India">All India</option>
             <option value="Maharashtra">Maharashtra</option>
             <option value="Delhi NCR">Delhi NCR</option>
@@ -1013,6 +1103,84 @@
     // PHASE 1: SIMULATED VERIFIED RECRUITMENT DATABASE & API LAYER
     // =========================================================================
     const JOBS_DB = [
+      {
+        id: "hssc-tgt-03-2027",
+        title: "Trained Graduate Teacher (TGT) — ROH & Mewat Cadre (Advt. 03/2027)",
+        organization: "Haryana Staff Selection Commission (HSSC) — Elementary Education Dept.",
+        sector: "Government",
+        subSector: "State Govt",
+        state: "Haryana",
+        qualification: "Any Graduate",
+        industry: "Education & Teaching",
+        vacanciesCount: 1470,
+        salaryRange: "FPL-7 (Haryana Pay Matrix)",
+        publishedDate: "2027-01-01",
+        closingDate: "2027-01-23",
+        daysLeft: 22,
+        trending: true,
+        featured: true,
+        officialPortalName: "HSSC Official Portal",
+        officialPortalDomain: "hssc.gov.in",
+        notificationRef: "Advt. No. 03/2027 (01.01.2027)",
+        notificationUrl: "https://www.hssc.gov.in",
+        applyUrl: "https://adv032027.hryssc.com",
+        lastVerified: "Today, 01 Jan 2027 (Verified)",
+        summary: "1,470 TGT posts (1,220 Rest of Haryana + 250 Mewat cadre) across Social Studies (800), Mathematics (425), Urdu (95), Home Science (85), Science (40), and Music (25). Requires Graduation (50% in subject) + B.Ed./D.El.Ed./JBT + HTET/STET (no CET required). Online apply: 11–23 Jan 2027; fee till 25 Jan; correction 26–28 Jan; age 18–42.",
+        tags: ["haryana", "hssc", "tgt", "teacher", "teaching", "bed", "htet", "stet", "govt", "government", "state", "graduate"],
+        corrigenda: []
+      },
+      {
+        id: "hssc-cet-group-c-2027",
+        title: "Haryana CET Phase II Group C Recruitment (7 Advertisements)",
+        organization: "Haryana Staff Selection Commission (HSSC)",
+        sector: "Government",
+        subSector: "State Govt",
+        state: "Haryana",
+        qualification: "Any Graduate",
+        industry: "Civil Services & Admin",
+        vacanciesCount: 9513,
+        salaryRange: "Haryana Group C Pay Matrix",
+        publishedDate: "2027-01-01",
+        closingDate: "2027-01-23",
+        daysLeft: 22,
+        trending: true,
+        featured: false,
+        officialPortalName: "HSSC Official Portal",
+        officialPortalDomain: "hssc.gov.in",
+        notificationRef: "Advt. 01/2027, 02/2027, 04–07/2027",
+        notificationUrl: "https://www.hssc.gov.in",
+        applyUrl: "https://www.hssc.gov.in",
+        lastVerified: "Today, 01 Jan 2027 (Verified)",
+        summary: "9,513 Group C vacancies across seven HSSC notifications including Sub Inspector (Cooperative Societies), Auditor, Accountant, Agriculture Inspector, Mechanic, JE Electrical/Civil, and Assistant Lineman. Online registration: 11–23 Jan 2027 (Group C CET qualified).",
+        tags: ["haryana", "hssc", "cet", "group c", "govt", "government", "state", "graduate", "diploma"],
+        corrigenda: []
+      },
+      {
+        id: "hssc-police-si-2027",
+        title: "Haryana Police Sub Inspector (Male) Recruitment 2027",
+        organization: "Haryana Staff Selection Commission (HSSC)",
+        sector: "Government",
+        subSector: "State Govt",
+        state: "Haryana",
+        qualification: "Any Graduate",
+        industry: "Civil Services & Admin",
+        vacanciesCount: 374,
+        salaryRange: "Haryana Police SI Pay Scale",
+        publishedDate: "2027-01-01",
+        closingDate: "2027-01-25",
+        daysLeft: 24,
+        trending: false,
+        featured: false,
+        officialPortalName: "HSSC Official Portal",
+        officialPortalDomain: "hssc.gov.in",
+        notificationRef: "HSSC Police SI 2027 (01.01.2027)",
+        notificationUrl: "https://www.hssc.gov.in",
+        applyUrl: "https://www.hssc.gov.in",
+        lastVerified: "Today, 01 Jan 2027 (Verified)",
+        summary: "374 Haryana Police Sub Inspector (Male) vacancies advertised on 1 Jan 2027. Age limit 21–27 years as on 01.01.2027. Online applications open 11–25 Jan 2027.",
+        tags: ["haryana", "police", "si", "sub inspector", "hssc", "govt", "government", "state", "graduate"],
+        corrigenda: []
+      },
       {
         id: "kpsc-ae-2026",
         title: "Assistant Engineer (Civil & Mechanical) — Group B",
@@ -1562,6 +1730,7 @@
       industry: "ALL",
       sortBy: "relevance",
       corrigendumOnly: false,
+      eligibleQualMode: null,
       savedIds: [],
       alertRules: [],
       profile: null,
@@ -1603,6 +1772,7 @@
       if (!q) return parsed;
 
       const stateMap = {
+        "haryana": "Haryana", "panchkula": "Haryana", "mewat": "Haryana", "hssc": "Haryana", "hpsc": "Haryana",
         "karnataka": "Karnataka", "bengaluru": "Karnataka", "bangalore": "Karnataka",
         "maharashtra": "Maharashtra", "pune": "Maharashtra", "mumbai": "Maharashtra",
         "delhi": "Delhi NCR", "ncr": "Delhi NCR",
@@ -1616,7 +1786,7 @@
       }
 
       const sectorMap = {
-        "govt": "Government", "government": "Government", "sarkari": "Government", "upsc": "Government", "ssc": "Government", "kpsc": "Government", "rrb": "Government", "ibps": "Government",
+        "govt": "Government", "government": "Government", "sarkari": "Government", "upsc": "Government", "ssc": "Government", "kpsc": "Government", "hssc": "Government", "hpsc": "Government", "tgt": "Government", "teacher": "Government", "teaching": "Government", "rrb": "Government", "ibps": "Government",
         "psu": "PSU", "ongc": "PSU", "ntpc": "PSU", "gate": "PSU",
         "private": "Private", "tcs": "Private", "infosys": "Private", "google": "Private",
         "apprentice": "Apprenticeship", "apprenticeship": "Apprenticeship", "nats": "Apprenticeship",
@@ -1657,7 +1827,10 @@
             return false;
           }
         }
-        if (state.qualification !== "ALL" && job.qualification !== state.qualification) return false;
+        if (state.eligibleQualMode) {
+          const allowed = QUAL_ELIGIBLE_MAP[state.eligibleQualMode] || [state.eligibleQualMode];
+          if (!allowed.includes(job.qualification)) return false;
+        } else if (state.qualification !== "ALL" && job.qualification !== state.qualification) return false;
         if (state.industry !== "ALL" && job.industry !== state.industry) return false;
         if ((state.corrigendumOnly || intent.wantsCorrigendum) && job.corrigenda.length === 0) return false;
         if (intent.wantsClosingSoon && job.daysLeft > 10) return false;
@@ -1761,6 +1934,7 @@
       if (intent.wantsCorrigendum) chips.push(`Filter: Corrigendum Issued`);
       if (intent.wantsClosingSoon) chips.push(`Filter: Closing ≤ 10 days`);
       if (state.industry !== "ALL") chips.push(`Industry: ${state.industry}`);
+      if (state.eligibleQualMode) chips.push(`Eligible for: ${state.eligibleQualMode}`);
 
       if (chips.length > 0) {
         intentBar.classList.remove("hidden");
@@ -1835,7 +2009,7 @@
       `).join("");
 
       // 7. State-wise Discovery
-      const states = ["Karnataka", "All India", "Maharashtra", "Delhi NCR", "Tamil Nadu", "Telangana", "Uttar Pradesh", "Gujarat", "International"];
+      const states = ["Haryana", "Karnataka", "All India", "Maharashtra", "Delhi NCR", "Tamil Nadu", "Telangana", "Uttar Pradesh", "Gujarat", "International"];
       document.getElementById("state-grid").innerHTML = states.map(st => {
         const count = JOBS_DB.filter(j => st === "All India" ? j.state === "All India" : (j.state === st || j.state === "All India")).length;
         return `
@@ -2211,6 +2385,37 @@
       updateSavedUI();
       renderExplorer();
       renderRecommendations();
+      const savedElig = safeLoadStorage("bcai_elig", null);
+      if (savedElig) {
+        if (savedElig.qual) document.getElementById("elig-qual").value = savedElig.qual;
+        if (savedElig.stream) document.getElementById("elig-stream").value = savedElig.stream;
+        if (savedElig.homeState) document.getElementById("elig-state").value = savedElig.homeState;
+        if (savedElig.age) document.getElementById("elig-age").value = savedElig.age;
+      }
+      renderEligibilityChecker();
+      ["elig-qual", "elig-stream", "elig-state", "elig-age"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener(id === "elig-age" ? "input" : "change", renderEligibilityChecker);
+      });
+      document.getElementById("btn-apply-eligible-explorer").addEventListener("click", () => {
+        const qVal = document.getElementById("elig-qual").value;
+        const stVal = document.getElementById("elig-state").value;
+        state.query = "";
+        state.sector = "ALL";
+        state.qualification = "ALL";
+        state.industry = "ALL";
+        state.corrigendumOnly = false;
+        state.eligibleQualMode = qVal;
+        state.stateFilter = stVal;
+        document.getElementById("ai-search-input").value = "";
+        document.getElementById("filter-sector").value = "ALL";
+        document.getElementById("filter-qualification").value = "ALL";
+        document.getElementById("filter-state").value = stVal;
+        document.getElementById("toggle-corrigendum-only").checked = false;
+        renderExplorer();
+        showToast(`Showing all vacancies eligible for ${qVal}.`);
+        document.getElementById("results-section").scrollIntoView({ behavior: "smooth" });
+      });
     }
 
     // =========================================================================
@@ -2257,6 +2462,129 @@
     // =========================================================================
     // INITIALIZATION & EVENT LISTENERS
     // =========================================================================
+
+    // =========================================================================
+    // HIERARCHICAL QUALIFICATION ELIGIBILITY & CAREER PATHWAY ENGINE
+    // =========================================================================
+    const QUAL_ELIGIBLE_MAP = {
+      "10th / 12th Pass": ["10th / 12th Pass"],
+      "Diploma / ITI": ["Diploma / ITI", "10th / 12th Pass"],
+      "Any Graduate": ["Any Graduate", "10th / 12th Pass"],
+      "B.Tech / B.E.": ["B.Tech / B.E.", "Any Graduate", "Diploma / ITI", "10th / 12th Pass"],
+      "Postgraduate / M.Tech": ["Postgraduate / M.Tech", "B.Tech / B.E.", "Any Graduate", "10th / 12th Pass"],
+      "PhD / Research": ["PhD / Research", "Postgraduate / M.Tech", "B.Tech / B.E.", "Any Graduate", "10th / 12th Pass"]
+    };
+
+    const CAREER_PATHWAYS = {
+      "10th / 12th Pass": [
+        { track: "National Apprenticeships (NAPS / IOCL / Railways)", detail: "Paid statutory technical & trade apprenticeships with official certification." },
+        { track: "SSC CHSL / MTS & State Clerical Cadres", detail: "Central & State government Group-C administrative and support roles." },
+        { track: "Defence, Agniveer & Railway Group-D / ALP", detail: "Entry-level technical, security, and railway operations tracks." }
+      ],
+      "Diploma / ITI": [
+        { track: "RRB Technician Grade I/III & Junior Engineer (JE)", detail: "High-volume Indian Railways technical recruitment across 21 RRBs." },
+        { track: "PSU & Aerospace Apprenticeships (HAL, BHEL, IOCL)", detail: "Hands-on NATS/NAPS diploma training with direct industry pathways." },
+        { track: "State PWD / Electricity Board Junior Engineers", detail: "State government technical engineering cadres." }
+      ],
+      "Any Graduate": [
+        { track: "UPSC Civil Services, State PSCs & SSC CGL", detail: "Group A/B/C officer & inspector posts open to graduates from any stream." },
+        { track: "Public Sector Banking & Insurance (IBPS PO, SBI, RBI)", detail: "Probationary Officer, Specialist, and Regulatory body careers." },
+        { track: "Government Policy Internships (MeitY / NITI Aayog)", detail: "Structured internships in Digital Public Infrastructure & governance." }
+      ],
+      "B.Tech / B.E.": [
+        { track: "UPSC ESE, State PSC AE (KPSC) & PSU GATE (ONGC / NTPC)", detail: "Class-I engineering officer & Maharatna PSU E1 executive tracks." },
+        { track: "ISRO / DRDO Technical & Private AI / Cloud Engineering", detail: "Space, defence R&D, semiconductor, and top-tier tech roles." },
+        { track: "All Graduate Govt Exams (SSC CGL, IBPS PO, Civil Services)", detail: "Engineering graduates are also fully eligible for general graduate drives." }
+      ],
+      "Postgraduate / M.Tech": [
+        { track: "Semiconductor, Core R&D & Global Fellowships (CERN / DAAD)", detail: "Specialized Indian deep-tech and international research fellowships." },
+        { track: "PSU Specialist, UPSC ESE & State Gazetted Technical Posts", detail: "Higher technical & managerial cadres across central/state bodies." },
+        { track: "CSIR-NET / UGC-NET & Teaching / Research Associateships", detail: "University faculty and national lab research tracks." }
+      ],
+      "PhD / Research": [
+        { track: "Premier Institute Research Associates (IISc, IITs, DRDO, ISRO)", detail: "Postdoctoral, Scientist-C/D, and funded lab leadership roles." },
+        { track: "International Research Fellowships (CERN, Max Planck, Marie Curie)", detail: "Global scientific collaborations open to Indian scholars." },
+        { track: "Senior Specialist & Policy Advisory Roles", detail: "Direct-entry specialist recruitment in ministries, PSUs, and AI labs." }
+      ]
+    };
+
+    function getEligibleVacanciesForProfile(qual, stream, homeState, age) {
+      const allowedQuals = QUAL_ELIGIBLE_MAP[qual] || [qual];
+      return JOBS_DB.filter(job => {
+        if (!allowedQuals.includes(job.qualification)) return false;
+        if (homeState !== "ALL" && job.state !== homeState && job.state !== "All India" && job.state !== "International") return false;
+        return true;
+      }).map(job => {
+        let fit = job.qualification === qual ? 98 : 86;
+        let reason = job.qualification === qual
+          ? `Direct degree match (${qual})`
+          : `Higher-degree eligible (${qual} qualifies for ${job.qualification})`;
+        if (stream !== "ALL" && job.industry === stream) {
+          fit = Math.min(99, fit + 4);
+          reason = `Exact degree + ${stream} stream fit`;
+        }
+        if (age && age > 35 && job.sector === "Internship") {
+          fit -= 15;
+          reason = `Check notice age limit (entered age: ${age})`;
+        }
+        return { job, fit, reason };
+      }).sort((a, b) => b.fit - a.fit || a.job.daysLeft - b.job.daysLeft);
+    }
+
+    function renderEligibilityChecker() {
+      const qualEl = document.getElementById("elig-qual");
+      const streamEl = document.getElementById("elig-stream");
+      const stateEl = document.getElementById("elig-state");
+      const ageEl = document.getElementById("elig-age");
+      if (!qualEl) return;
+
+      const qual = qualEl.value;
+      const stream = streamEl.value;
+      const homeState = stateEl.value;
+      const age = parseInt(ageEl.value, 10) || null;
+
+      safeSaveStorage("bcai_elig", { qual, stream, homeState, age });
+
+      const eligible = getEligibleVacanciesForProfile(qual, stream, homeState, age);
+      const allowedQuals = QUAL_ELIGIBLE_MAP[qual] || [qual];
+
+      document.getElementById("elig-count-badge").textContent = `${eligible.length} eligible ${eligible.length === 1 ? "drive" : "drives"}`;
+      document.getElementById("elig-rule-note").innerHTML =
+        `With <strong>${qual}</strong>, you qualify for postings requiring: <span class="text-cyan-400 font-medium">${allowedQuals.join(" • ")}</span>.`;
+
+      const tracks = CAREER_PATHWAYS[qual] || [];
+      document.getElementById("elig-pathways-list").innerHTML = tracks.map(t => `
+        <div class="p-2.5 rounded-lg bg-slate-900/40 border border-sub">
+          <div class="font-semibold text-xs">${t.track}</div>
+          <div class="text-[11px] text-sec mt-0.5">${t.detail}</div>
+        </div>
+      `).join("");
+
+      const preview = document.getElementById("elig-jobs-preview");
+      if (eligible.length === 0) {
+        preview.innerHTML = `<div class="col-span-2 p-4 rounded-xl border border-sub text-xs text-sec">No active listings matched this exact combination. Try setting Home State to All States &amp; UTs.</div>`;
+      } else {
+        preview.innerHTML = eligible.slice(0, 4).map(({ job, fit, reason }) => `
+          <div class="p-3.5 rounded-xl border border-sub bg-blue-500/5 hover:border-cyan-400/50 transition flex flex-col justify-between gap-2">
+            <div>
+              <div class="flex items-center justify-between gap-1 text-[11px] mb-1">
+                <span class="px-2 py-0.5 rounded border ${sectorBadgeClass(job.sector)} font-semibold">${job.sector}</span>
+                <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 font-bold">${fit}% Eligible</span>
+              </div>
+              <button type="button" class="btn-open-detail text-left font-bold text-xs sm:text-sm hover:text-cyan-400 leading-snug" data-id="${job.id}">${job.title}</button>
+              <div class="text-[11px] text-sec mt-0.5">${job.organization} • ${job.state}</div>
+              <div class="text-[11px] text-cyan-400 mt-1">${reason}</div>
+            </div>
+            <div class="flex items-center justify-between text-[11px] pt-2 border-t border-sub">
+              <span class="text-mut">${job.vacanciesCount.toLocaleString("en-IN")} posts • ${job.daysLeft}d left</span>
+              <button type="button" class="btn-open-detail font-semibold text-cyan-400 hover:underline" data-id="${job.id}">Inspect →</button>
+            </div>
+          </div>
+        `).join("");
+      }
+      lucide.createIcons();
+    }
+
     document.addEventListener("DOMContentLoaded", () => {
       state.savedIds = safeLoadStorage("bcai_saved", []);
       state.alertRules = safeLoadStorage("bcai_rules", []);
@@ -2324,6 +2652,7 @@
         state.industry = "ALL";
         state.sortBy = "relevance";
         state.corrigendumOnly = false;
+        state.eligibleQualMode = null;
         searchInput.value = "";
         clearBtn.classList.add("hidden");
         document.getElementById("filter-sector").value = "ALL";
@@ -2516,6 +2845,7 @@
           if (typeof renderHomepageSections === "function") renderHomepageSections();
           if (typeof renderExplorer === "function") renderExplorer();
           if (typeof renderRecommendations === "function") renderRecommendations();
+          if (typeof renderEligibilityChecker === "function") renderEligibilityChecker();
           if (typeof updateAlertPreview === "function") updateAlertPreview();
           if (typeof renderAnalyticsChart === "function") renderAnalyticsChart();
         }
